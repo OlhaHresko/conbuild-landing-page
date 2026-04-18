@@ -1,7 +1,7 @@
 /* --------- GENERAL --------- */
 
 :root {
-  /* --- COLORS --- */
+  /* --- 01 COLORS --- */
   --bg-color: #ffffff;
   --dark: #0e0e0e;
   --accent: #fb5b11;
@@ -13,11 +13,14 @@
   --status-items: #f8f8f8;
   --light: #d9d9d9;
   --footer-light: rgba(255, 255, 255, 0.7);
-  /* --- TYPOGRAPHY --- */
+  /* --- 02 TYPOGRAPHY --- */
+  /* --- FONT FAMILIES --- */
   --font-main: "Barlow", sans-serif;
   --font-accent: "Jost", sans-serif;
   --font-copyright: "DM Sans", sans-serif;
-  /* --- SPACING --- */
+  /* --- FLUID FONT SIZES --- */
+  /* --- STATIC FONT SIZES --- */
+  /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
   --space-xs: 0.5rem;

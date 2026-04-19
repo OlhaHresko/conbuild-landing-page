@@ -19,6 +19,21 @@
   --font-accent: "Jost", sans-serif;
   --font-copyright: "DM Sans", sans-serif;
   /* --- FLUID FONT SIZES --- */
+  --fs-body: clamp(0.875rem, 0.8393rem + 0.1786vw, 1rem);
+  --fs-hero-title: clamp(2.375rem, -0.8393rem + 8.9286vw, 9.875rem);
+  --fs-section-title: clamp(1.875rem, 1.4821rem + 1.9643vw, 3.25rem);
+  --fs-section-description: clamp(0.875rem, 0.6964rem + 0.8929vw, 1.5rem);
+  --fs-about-span: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
+  --fs-swiper-second: clamp(1.375rem, 1.1964rem + 0.8929vw, 2rem);
+  --fs-projects-name: clamp(1.125rem, 0.875rem + 1.25vw, 2rem);
+  --fs-process-button: clamp(1rem, 0.8571rem + 0.7143vw, 1.5rem);
+  --fs-testimonials-role: clamp(0.75rem, 0.5357rem + 1.0714vw, 1.5rem);
+  --fs-team-member-name: clamp(1.125rem, 1.0179rem + 0.5357vw, 1.5rem);
+  --fs-team-member-name-active: clamp(1.25rem, 1.0357rem + 1.0714vw, 2rem);
+  --fs-price: clamp(1.5rem, 1.3571rem + 0.7143vw, 2rem);
+  --fs-blog-main-article-date: clamp(0.9375rem, 0.7768rem + 0.8036vw, 1.5rem);
+  --fs-blog-main-article-title: clamp(1.625rem, 1.5179rem + 0.5357vw, 2rem);
+  --fs-footer-rights: clamp(0.75rem, 0.6786rem + 0.3571vw, 1rem);
   /* --- STATIC FONT SIZES --- */
   /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
@@ -31,6 +46,7 @@
   --space-2xl: 2rem;
   --space-3xl: 2.5rem;
   --space-4xl: 3rem;
+  --space-front-loader: clamp(15rem, calc(45rem - (119rem - 100vw) * 3), 31.25rem);
   /* --- BORDER RADIUS */
   --radius-xs: 0.125rem;
   --radius-sm: 0.25rem;
@@ -72,7 +88,7 @@ body {
 
   color: var(--dark-text);
   font-family: var(--font-main);
-  font-size: clamp(0.875rem, 0.8393rem + 0.1786vw, 1rem);
+  font-size: var(--fs-body);
   line-height: 1.625;
 
   -webkit-font-smoothing: antialiased;
@@ -537,7 +553,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: clamp(2.375rem, -0.8393rem + 8.9286vw, 9.875rem);
+  font-size: var(--fs-hero-title);
   font-weight: 600;
   line-height: 0.873;
 }
@@ -546,7 +562,7 @@ video {
   margin-bottom: var(--space-4xl);
 
   color: var(--light-text);
-  font-size: clamp(0.875rem, 0.6964rem + 0.8929vw, 1.5rem);
+  font-size: var(--fs-section-description);
   line-height: 1.417;
 }
 
@@ -560,7 +576,7 @@ video {
   padding: var(--space-md) var(--space-2xl);
 
   font-family: var(--font-accent);
-  font-size: clamp(0.875rem, 0.8393rem + 0.1786vw, 1rem);
+  font-size: var(--fs-body);
   font-weight: 600;
   line-height: 1.625;
 
@@ -619,7 +635,7 @@ video {
 .front-loader {
   position: absolute;
   bottom: -9.5rem;
-  left: clamp(15rem, calc(45rem - (119rem - 100vw) * 3), 31.25rem);
+  left: var(--space-front-loader);
 }
 
 .crane {
@@ -675,7 +691,7 @@ video {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.875rem, 1.4821rem + 1.9643vw, 3.25rem);
+  font-size: var(--fs-section-title);
   font-weight: 600;
   line-height: 1.192;
 }
@@ -846,7 +862,7 @@ video {
 .about-span {
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
+  font-size: var(--fs-about-span);
   font-weight: 600;
   line-height: 1;
 }
@@ -861,7 +877,7 @@ video {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
+  font-size: var(--fs-about-span);
   font-weight: 600;
   line-height: 1;
   text-align: left;
@@ -1003,7 +1019,7 @@ video {
 .swiper-second-name {
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: clamp(1.375rem, 1.1964rem + 0.8929vw, 2rem);
+  font-size: var(--fs-swiper-second);
   font-weight: 600;
   line-height: 1.313;
 }
@@ -1062,7 +1078,7 @@ video {
 
 .status-number {
   color: var(--dark);
-  font-size: clamp(1.875rem, 1.4821rem + 1.9643vw, 3.25rem);
+  font-size: var(--fs-section-title);
   font-weight: 600;
   line-height: 1.192;
 
@@ -1071,7 +1087,7 @@ video {
 
 .status-descr {
   color: var(--dark);
-  font-size: clamp(0.875rem, 0.6964rem + 0.8929vw, 1.5rem);
+  font-size: var(--fs-section-description);
   font-weight: 600;
   line-height: 1.417;
 
@@ -1247,7 +1263,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: clamp(1.125rem, 0.875rem + 1.25vw, 2rem);
+  font-size: var(--fs-projects-name);
   font-weight: 600;
   line-height: 1.313;
 
@@ -1317,7 +1333,7 @@ video {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.8571rem + 0.7143vw, 1.5rem);
+  font-size: var(--fs-process-button);
   font-weight: 600;
   line-height: 1.417;
 
@@ -1493,7 +1509,7 @@ iframe {
 
   color: var(--dark-text);
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
+  font-size: var(--fs-about-span);
   line-height: 1.313;
 }
 
@@ -1525,7 +1541,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
+  font-size: var(--fs-about-span);
   font-weight: 600;
   line-height: 1.15;
 }
@@ -1538,7 +1554,7 @@ iframe {
   display: none;
 
   color: var(--dark-text);
-  font-size: clamp(var(--space-sm), 0.5357rem + 1.0714vw, 1.5rem);
+  font-size: var(--fs-testimonials-role);
   line-height: 1.3;
 }
 
@@ -1664,7 +1680,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.125rem, 1.0179rem + 0.5357vw, 1.5rem);
+  font-size: var(--fs-team-member-name);
   font-weight: 600;
   line-height: 1.417;
   text-align: end;
@@ -1676,13 +1692,13 @@ iframe {
   margin-bottom: 0;
 
   color: var(--accent);
-  font-size: clamp(1.25rem, 1.0357rem + 1.0714vw, 2rem);
+  font-size: var(--fs-team-member-name-active);
   line-height: 1.313;
   text-decoration: underline;
 }
 
 .team-member-position {
-  font-size: clamp(0.875rem, 0.6964rem + 0.8929vw, 1.5rem);
+  font-size: var(--fs-section-description);
   text-align: end;
 }
 
@@ -1740,7 +1756,7 @@ iframe {
 .price {
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.5rem, 1.3571rem + 0.7143vw, 2rem);
+  font-size: var(--fs-price);
   font-weight: 600;
   line-height: 1.313;
 }
@@ -1899,7 +1915,7 @@ iframe {
   background-repeat: no-repeat;
 
   color: var(--bg-color);
-  font-size: clamp(0.9375rem, 0.7768rem + 0.8036vw, 1.5rem);
+  font-size: var(--fs-blog-main-article-date);
   line-height: 1.417;
   text-align: center;
 
@@ -1970,7 +1986,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.625rem, 1.5179rem + 0.5357vw, 2rem);
+  font-size: var(--fs-blog-main-article-title);
   font-weight: 600;
   line-height: 1.313;
 }
@@ -2069,7 +2085,7 @@ iframe {
   color: var(--dark);
   text-transform: capitalize;
   font-family: var(--font-accent);
-  font-size: clamp(1rem, 0.8571rem + 0.7143vw, 1.5rem);
+  font-size: var(--fs-process-button);
   font-weight: 600;
   line-height: 1.417;
 }
@@ -2193,7 +2209,7 @@ iframe {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: clamp(1.25rem, 1.0357rem + 1.0714vw, 2rem);
+  font-size: var(--fs-team-member-name-active);
   font-weight: 600;
   line-height: 1.313;
 
@@ -2359,7 +2375,7 @@ iframe {
 
   color: var(--footer-light);
   font-family: var(--font-copyright);
-  font-size: clamp(0.75rem, 0.6786rem + 0.3571vw, 1rem);
+  font-size: var(--fs-footer-rights);
   text-transform: capitalize;
 }
 

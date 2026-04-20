@@ -35,6 +35,13 @@
   --fs-blog-main-article-title: clamp(1.625rem, 1.5179rem + 0.5357vw, 2rem);
   --fs-footer-rights: clamp(0.75rem, 0.6786rem + 0.3571vw, 1rem);
   /* --- STATIC FONT SIZES --- */
+  --fs-2xs: 0.875rem;
+  --fs-xs: 1rem;
+  --fs-sm: 1.125rem;
+  --fs-md: 1.25rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2rem;
   /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
@@ -237,14 +244,14 @@ video {
 
 .logo-text {
   color: var(--bg-color);
-  font-size: 0.875rem;
+  font-size: var(--fs-2xs);
   line-height: 1.714;
 }
 
 .logo-name {
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: 2rem;
+  font-size: var(--fs-2xl);
   font-weight: 600;
   line-height: 1;
 }
@@ -297,7 +304,7 @@ video {
 
 .contacts-text {
   color: var(--contacts-color);
-  font-size: 0.875rem;
+  font-size: var(--fs-2xs);
   line-height: 1.714;
 
   transition: color var(--transition);
@@ -478,14 +485,14 @@ video {
 
 .phone-text-cta {
   color: var(--contacts-color);
-  font-size: 0.875rem;
+  font-size: var(--fs-2xs);
   line-height: 1.714;
 }
 
 .phone-text-number {
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: 1rem;
+  font-size: var(--fs-xs);
   font-weight: 600;
 }
 
@@ -792,7 +799,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: 1.5rem;
+  font-size: var(--fs-lg);
   font-weight: 600;
   line-height: 1.417;
   text-decoration: underline;
@@ -2010,7 +2017,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 1rem;
+  font-size: var(--fs-xs);
   font-weight: 600;
   fill: var(--dark);
 
@@ -2232,7 +2239,7 @@ iframe {
   background-color: transparent;
 
   color: var(--bg-color);
-  font-size: 1rem;
+  font-size: var(--fs-xs);
 }
 
 .sign-up-label {
@@ -2241,7 +2248,7 @@ iframe {
   left: 0;
 
   color: rgba(255, 255, 255, 0.5);
-  font-size: 0.81rem;
+  font-size: var(--fs-2xs);
 
   pointer-events: none;
 
@@ -2442,7 +2449,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 1.5rem;
+  font-size: var(--fs-lg);
   font-weight: 600;
   line-height: 1.417;
 }
@@ -2459,14 +2466,14 @@ iframe {
 }
 
 .modal-subscribe-text {
-  font-size: 1.125rem;
+  font-size: var(--fs-sm);
 }
 
 .modal-subscribe-span {
   margin-bottom: var(--space-2xl);
 
   color: var(--accent);
-  font-size: 1.125rem;
+  font-size: var(--fs-sm);
   font-style: italic;
 }
 
@@ -2536,7 +2543,7 @@ iframe {
   margin-bottom: var(--space-lg);
 
   font-family: var(--font-accent);
-  font-size: 1.06rem;
+  font-size: var(--fs-xs);
   font-weight: 600;
 }
 
@@ -2635,7 +2642,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 2rem;
+  font-size: var(--fs-2xl);
   font-weight: 600;
   line-height: 1.313;
 }
@@ -2725,7 +2732,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 2rem;
+  font-size: var(--fs-2xl);
   font-weight: 600;
   line-height: 1.313;
 }
@@ -2741,7 +2748,7 @@ iframe {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: 1.125rem;
+  font-size: var(--fs-sm);
   font-weight: 600;
 }
 
@@ -2799,7 +2806,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 2rem;
+  font-size: var(--fs-2xl);
   font-weight: 600;
   line-height: 1.313;
 
@@ -2828,7 +2835,7 @@ iframe {
 .modal-team-name {
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: 1.75rem;
+  font-size: var(--fs-xl);
   font-weight: 600;
   line-height: 1.417;
   text-align: center;
@@ -2839,7 +2846,7 @@ iframe {
 }
 
 .modal-team-position {
-  font-size: 1.25rem;
+  font-size: var(--fs-md);
   text-align: center;
 }
 
@@ -2985,7 +2992,7 @@ iframe {
   margin-bottom: var(--space-xl);
 
   color: var(--dark);
-  font-size: 1.125rem;
+  font-size: var(--fs-sm);
   font-weight: 600;
 }
 
@@ -3019,7 +3026,7 @@ iframe {
   border-bottom: 1px solid var(--accent);
 
   font-family: var(--font-accent);
-  font-size: 1rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.125rem;
 }
 
@@ -3090,7 +3097,7 @@ input:-webkit-autofill:active {
   border-radius: var(--radius-sm);
 
   font-family: var(--font-accent);
-  font-size: 1rem;
+  font-size: var(--fs-xs);
 }
 
 .modal-pricing-logo {
@@ -3161,7 +3168,7 @@ input:-webkit-autofill:active {
   display: flex;
   align-items: center;
 
-  font-size: 1rem;
+  font-size: var(--fs-xs);
   line-height: 1.4;
 }
 
@@ -3468,7 +3475,7 @@ input[type="checkbox"] {
     margin-bottom: var(--space-xs);
     padding: var(--space-3xs) var(--space-xs);
 
-    font-size: 0.875rem;
+    font-size: var(--fs-2xs);
   }
 
   .projects-item-button-container {
@@ -3854,7 +3861,7 @@ input[type="checkbox"] {
     width: 5rem;
     height: var(--space-xl);
 
-    font-size: 0.9rem;
+    font-size: var(--fs-2xs);
   }
 
   .pricing-button {
@@ -4254,7 +4261,7 @@ input[type="checkbox"] {
   }
 
   .logo-name {
-    font-size: 1.25rem;
+    font-size: var(--fs-md);
   }
 
  .logo-wrapper {
@@ -4645,7 +4652,7 @@ input[type="checkbox"] {
   }
 
   .blog-button-listed {
-    font-size: 0.875rem;
+    font-size: var(--fs-2xs);
   }
 
   .sign-up-wrapper {

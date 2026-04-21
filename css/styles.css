@@ -42,6 +42,11 @@
   --fs-lg: 1.5rem;
   --fs-xl: 1.75rem;
   --fs-2xl: 2rem;
+  /* --- FONT WEIGHTS --- */
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
   /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
@@ -112,7 +117,7 @@ h6 {
   margin: 0;
   padding: 0;
 
-  font-weight: normal;
+  font-weight: var(--fw-normal);
 }
 
 a {
@@ -252,7 +257,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1;
 }
 
@@ -408,7 +413,7 @@ video {
 
   height: 100%;
 
-  font-weight: 700;
+  font-weight: var(--fw-bold);
   color: var(--bg-color);
 
   transition: color var(--transition);
@@ -493,7 +498,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-xs);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 /* --------- HERO --------- */
@@ -561,7 +566,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-hero-title);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 0.873;
 }
 
@@ -584,7 +589,7 @@ video {
 
   font-family: var(--font-accent);
   font-size: var(--fs-body);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.625;
 
   border: 1px solid var(--dark);
@@ -677,7 +682,7 @@ video {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .section-name::before {
@@ -699,7 +704,7 @@ video {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-section-title);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.192;
 }
 
@@ -800,7 +805,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-lg);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
   text-decoration: underline;
 }
@@ -870,7 +875,7 @@ video {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1;
 }
 
@@ -885,7 +890,7 @@ video {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1;
   text-align: left;
 
@@ -1027,7 +1032,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-swiper-second);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 }
 
@@ -1086,7 +1091,7 @@ video {
 .status-number {
   color: var(--dark);
   font-size: var(--fs-section-title);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.192;
 
   transition: color var(--transition);
@@ -1095,7 +1100,7 @@ video {
 .status-descr {
   color: var(--dark);
   font-size: var(--fs-section-description);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
 
   transition: color var(--transition);
@@ -1257,7 +1262,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 
   background-color: var(--accent);
 }
@@ -1271,7 +1276,7 @@ video {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-projects-name);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 
   background-color: var(--dark);
@@ -1341,7 +1346,7 @@ video {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-process-button);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
 
   cursor: pointer;
@@ -1549,7 +1554,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.15;
 }
 
@@ -1688,7 +1693,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-team-member-name);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
   text-align: end;
 
@@ -1764,13 +1769,13 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-price);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 }
 
 .price-span {
   font-family: var(--font-accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .price-tariff {
@@ -1994,7 +1999,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-blog-main-article-title);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 }
 
@@ -2018,7 +2023,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-xs);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   fill: var(--dark);
 
   cursor: pointer;
@@ -2093,7 +2098,7 @@ iframe {
   text-transform: capitalize;
   font-family: var(--font-accent);
   font-size: var(--fs-process-button);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
 }
 
@@ -2217,7 +2222,7 @@ iframe {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-team-member-name-active);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 
   text-transform: capitalize;
@@ -2336,7 +2341,7 @@ iframe {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   text-transform: capitalize;
 }
 
@@ -2351,7 +2356,7 @@ iframe {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .footer-list {
@@ -2450,7 +2455,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-lg);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
 }
 
@@ -2544,7 +2549,7 @@ iframe {
 
   font-family: var(--font-accent);
   font-size: var(--fs-xs);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .blog-article-text {
@@ -2643,7 +2648,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 }
 
@@ -2733,7 +2738,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 }
 
@@ -2749,7 +2754,7 @@ iframe {
   color: var(--bg-color);
   font-family: var(--font-accent);
   font-size: var(--fs-sm);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .modal-project-wrapper {
@@ -2769,7 +2774,7 @@ iframe {
 .modal-project-features {
   padding-left: 1.5em;
 
-  font-weight: 500;
+  font-weight: var(--fw-medium);
 
   list-style-type: disc;
 }
@@ -2807,7 +2812,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.313;
 
   text-decoration: underline;
@@ -2836,7 +2841,7 @@ iframe {
   color: var(--dark);
   font-family: var(--font-accent);
   font-size: var(--fs-xl);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.417;
   text-align: center;
 }
@@ -2993,7 +2998,7 @@ iframe {
 
   color: var(--dark);
   font-size: var(--fs-sm);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .modal-pricing-cta {
@@ -3230,7 +3235,7 @@ input[type="checkbox"] {
 .modal-pricing-title {
   margin: 0 auto;
 
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .modal-pricing-subtitle {

@@ -47,6 +47,8 @@
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
+  /* LETTER SPACING */
+  --letter-spacing-wide: 0.125rem;
   /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
@@ -3032,7 +3034,7 @@ iframe {
 
   font-family: var(--font-accent);
   font-size: var(--fs-xs);
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-label-input::placeholder {
@@ -3118,11 +3120,11 @@ input:-webkit-autofill:active {
 
   padding-left: var(--space-md);
 
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-label-input-2.card-number::placeholder {
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-label-wrapper {
@@ -3139,11 +3141,11 @@ input:-webkit-autofill:active {
   width: 6.25rem;
 
   text-align: center;
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-label-input-2.exp::placeholder {
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-label-span.cvv {
@@ -3154,7 +3156,7 @@ input:-webkit-autofill:active {
   width: 6.25rem;
 
   text-align: center;
-  letter-spacing: 0.125rem;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .modal-form-payment input:focus {

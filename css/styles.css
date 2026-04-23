@@ -47,8 +47,18 @@
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
-  /* LETTER SPACING */
+  /* --- LETTER SPACING --- */
   --letter-spacing-wide: 0.125rem;
+  /* --- LINE HEIGHTS --- */
+  --lh-3xs: 0.873;
+  --lh-2xs: 1;
+  --lh-xs: 1.192;
+  --lh-sm: 1.313;
+  --lh-md: 1.417;
+  --lh-lg: 1.625;
+  --lh-xl: 1.714;
+  --lh-2xl: 2;
+  --lh-3xl: 2.25;
   /* --- 03 SPACING --- */
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
@@ -103,7 +113,7 @@ body {
   color: var(--dark-text);
   font-family: var(--font-main);
   font-size: var(--fs-body);
-  line-height: 1.625;
+  line-height: var(--lh-lg);
 
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -252,7 +262,7 @@ video {
 .logo-text {
   color: var(--bg-color);
   font-size: var(--fs-2xs);
-  line-height: 1.714;
+  line-height: var(--lh-xl);
 }
 
 .logo-name {
@@ -260,7 +270,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
   font-weight: var(--fw-semibold);
-  line-height: 1;
+  line-height: var(--lh-2xs);
 }
 
 .middle-header {
@@ -312,7 +322,7 @@ video {
 .contacts-text {
   color: var(--contacts-color);
   font-size: var(--fs-2xs);
-  line-height: 1.714;
+  line-height: var(--lh-xl);
 
   transition: color var(--transition);
 }
@@ -493,7 +503,7 @@ video {
 .phone-text-cta {
   color: var(--contacts-color);
   font-size: var(--fs-2xs);
-  line-height: 1.714;
+  line-height: var(--lh-xl);
 }
 
 .phone-text-number {
@@ -569,7 +579,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-hero-title);
   font-weight: var(--fw-semibold);
-  line-height: 0.873;
+  line-height: var(--lh-3xs);
 }
 
 .hero-descr {
@@ -577,7 +587,7 @@ video {
 
   color: var(--light-text);
   font-size: var(--fs-section-description);
-  line-height: 1.417;
+  line-height: var(--lh-md);
 }
 
 .button {
@@ -592,7 +602,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-body);
   font-weight: var(--fw-semibold);
-  line-height: 1.625;
+  line-height: var(--lh-lg);
 
   border: 1px solid var(--dark);
 
@@ -707,7 +717,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-section-title);
   font-weight: var(--fw-semibold);
-  line-height: 1.192;
+  line-height: var(--lh-xs);
 }
 
 .section-title.services-section-title {
@@ -808,7 +818,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-lg);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
   text-decoration: underline;
 }
 
@@ -878,7 +888,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
   font-weight: var(--fw-semibold);
-  line-height: 1;
+  line-height: var(--lh-2xs);
 }
 
 .about-span-reflection {
@@ -893,7 +903,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
   font-weight: var(--fw-semibold);
-  line-height: 1;
+  line-height: var(--lh-2xs);
   text-align: left;
 
   opacity: 1;
@@ -1035,7 +1045,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-swiper-second);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .swiper-second-points {
@@ -1094,7 +1104,7 @@ video {
   color: var(--dark);
   font-size: var(--fs-section-title);
   font-weight: var(--fw-semibold);
-  line-height: 1.192;
+  line-height: var(--lh-xs);
 
   transition: color var(--transition);
 }
@@ -1103,7 +1113,7 @@ video {
   color: var(--dark);
   font-size: var(--fs-section-description);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
 
   transition: color var(--transition);
 }
@@ -1279,7 +1289,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-projects-name);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 
   background-color: var(--dark);
 }
@@ -1349,7 +1359,7 @@ video {
   font-family: var(--font-accent);
   font-size: var(--fs-process-button);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
 
   cursor: pointer;
 
@@ -1524,7 +1534,7 @@ iframe {
   color: var(--dark-text);
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .testimonials-review.active {
@@ -1557,7 +1567,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
   font-weight: var(--fw-semibold);
-  line-height: 1.15;
+  line-height: var(--lh-2xs);
 }
 
 .testimonials-name.active {
@@ -1569,7 +1579,7 @@ iframe {
 
   color: var(--dark-text);
   font-size: var(--fs-testimonials-role);
-  line-height: 1.3;
+  line-height: var(--lh-sm);
 }
 
 .testimonials-role.active {
@@ -1696,7 +1706,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-team-member-name);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
   text-align: end;
 
   cursor: pointer;
@@ -1707,7 +1717,7 @@ iframe {
 
   color: var(--accent);
   font-size: var(--fs-team-member-name-active);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
   text-decoration: underline;
 }
 
@@ -1772,7 +1782,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-price);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .price-span {
@@ -1812,7 +1822,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  line-height: 2.25;
+  line-height: var(--lh-3xl);
 }
 
 .pricing-feature::before {
@@ -1930,7 +1940,7 @@ iframe {
 
   color: var(--bg-color);
   font-size: var(--fs-blog-main-article-date);
-  line-height: 1.417;
+  line-height: var(--lh-md);
   text-align: center;
 
   transform: translateX(-55%);
@@ -2002,7 +2012,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-blog-main-article-title);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .blog-main-article-paragraph {
@@ -2101,7 +2111,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-process-button);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
 }
 
 .blog-button.blog-button-listed {
@@ -2225,7 +2235,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-team-member-name-active);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 
   text-transform: capitalize;
 }
@@ -2458,7 +2468,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-lg);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
 }
 
 .modal-subscribe-wrapper {
@@ -2651,7 +2661,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .full-service-title::after {
@@ -2741,7 +2751,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 }
 
 .modal-project-type {
@@ -2815,7 +2825,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-2xl);
   font-weight: var(--fw-semibold);
-  line-height: 1.313;
+  line-height: var(--lh-sm);
 
   text-decoration: underline;
 }
@@ -2844,7 +2854,7 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-xl);
   font-weight: var(--fw-semibold);
-  line-height: 1.417;
+  line-height: var(--lh-md);
   text-align: center;
 }
 
@@ -3176,7 +3186,7 @@ input:-webkit-autofill:active {
   align-items: center;
 
   font-size: var(--fs-xs);
-  line-height: 1.4;
+  line-height: var(--lh-md);
 }
 
 input[type="checkbox"] {
@@ -3853,7 +3863,7 @@ input[type="checkbox"] {
   .pricing-feature {
     padding-left: var(--space-sm);
 
-    line-height: 2;
+    line-height: var(--lh-2xl);
   }
 
   .pricing-rectangle {

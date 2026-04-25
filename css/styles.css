@@ -71,16 +71,16 @@
   --size-3xl: 2.5rem;
   --size-4xl: 3rem;
   --size-front-loader: clamp(15rem, calc(45rem - (119rem - 100vw) * 3), 31.25rem);
-  /* --- BORDER RADIUS */
+  /* --- 04 BORDER RADIUS */
   --radius-xs: 0.125rem;
   --radius-sm: 0.25rem;
   --radius-md: 0.625rem;
   --radius-lg: 1.25rem;
   --radius-full: 50%;
-  /* --- SHADOWS --- */
+  /* --- 05 SHADOWS --- */
   --shadow-none: 0 0 0 rgba(0, 0, 0, 0);
   --shadow-sm: 0 0.625rem 1.875rem rgba(0, 0, 0, 0.05);
-  /* --- TRANSITIONS --- */
+  /* --- 06 TRANSITIONS --- */
   --transition: 0.3s ease;
 }
 

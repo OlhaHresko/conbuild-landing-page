@@ -384,8 +384,8 @@ video {
 .socials-icon {
   display: inline-block;
 
-  width: 1em;
-  height: 1em;
+  width: 1rem;
+  height: 1rem;
 
   stroke-width: 0;
   fill: rgba(255, 255, 255, 0.3);
@@ -1829,7 +1829,7 @@ iframe {
   content: "";
   position: absolute;
   left: 0;
-  top: 1em;
+  top: 1rem;
 
   width: var(--size-3xs);
   height: var(--size-3xs);
@@ -2572,7 +2572,7 @@ iframe {
 
 .blog-article-text > p {
   text-align: justify;
-  text-indent: 2em;
+  text-indent: 2rem;
 }
 
 .modal-blog-button {
@@ -2784,7 +2784,7 @@ iframe {
 }
 
 .modal-project-features {
-  padding-left: 1.5em;
+  padding-left: 1.5rem;
 
   font-weight: var(--fw-medium);
 
@@ -2792,7 +2792,7 @@ iframe {
 }
 
 .modal-project-features > li:not(:last-child) {
-  margin-bottom: 1em;
+  margin-bottom: 1rem;
 }
 
 .modal-project-text {

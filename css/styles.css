@@ -3786,10 +3786,6 @@ input[type="checkbox"] {
     gap: var(--size-xl);
   }
 
-  .testimonials-quote-line {
-    flex-shrink: 0;
-  }
-
   .testimonials-quote {
     width: 4.6rem;
     height: var(--size-4xl);
@@ -4071,10 +4067,6 @@ input[type="checkbox"] {
 
   .testimonials-persons-block {
     gap: var(--size-md);
-  }
-
-  .testimonials-quote-line {
-    flex-shrink: 0;
   }
 
   .testimonials-quote {
@@ -4519,6 +4511,10 @@ input[type="checkbox"] {
 
   .testimonials-persons-block {
     gap: var(--size-xs);
+  }
+
+  .testimonials-quote-line {
+    height: 15rem;
   }
 
   .testimonials-quote {

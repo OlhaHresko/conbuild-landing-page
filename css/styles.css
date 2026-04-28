@@ -3257,7 +3257,16 @@ input[type="checkbox"] {
 
 /* --------- MEDIA QUERIES --------- */
 
-/* --------- DESKTOP (<=90rem) --------- */
+/* --- INPUT DEVICE QUERIES --- */
+
+@media (hover: none) {
+  .projects-item-content {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* --- DESKTOP (<=90rem) --- */
 
 @media (width <= 90rem) {
   .container {
@@ -3411,7 +3420,7 @@ input[type="checkbox"] {
   }
 }
 
-/* --------- DESKTOP (<=75rem) --------- */
+/* --- DESKTOP (<=75rem) --- */
 
 @media (width <= 75rem) {
   .header {
@@ -3588,7 +3597,7 @@ input[type="checkbox"] {
   }
 }
 
-/* --------- TABLET (<=62rem) --------- */
+/* --- TABLET (<=62rem) --- */
 
 @media (width <= 62rem) {
   .logo-wrapper {
@@ -3932,7 +3941,7 @@ input[type="checkbox"] {
   }
 }
 
-/* --------- MOBILE (<48rem) --------- */
+/* --- MOBILE (<48rem) --- */
 
 @media (width <= 48rem) {
   .header {
@@ -4221,7 +4230,7 @@ input[type="checkbox"] {
   }
 }
 
-/* --------- MOBILE (<=36rem) --------- */
+/* --- MOBILE (<=36rem) --- */
 
 @media (width <= 36rem) {
   .container {

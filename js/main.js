@@ -440,10 +440,6 @@ function updateHoverSlide(swiper) {
       slide.addEventListener("mouseup", () => {
         button.classList.remove("clicked");
       });
-
-      slide.addEventListener("mouseleave", () => {
-        button.classList.remove("clicked");
-      });
     }
   });
 }

@@ -6,43 +6,43 @@ const burgerMenu = document.querySelector(".burger-menu");
 const navList = document.querySelector(".nav-list");
 
 function updateButtonActiveStates() {
-  const socialsOpen = getComputedStyle(socialsList).display === 'flex';
-  const navOpen = getComputedStyle(navList).display === 'flex';
+  const socialsOpen = getComputedStyle(socialsList).display === "flex";
+  const navOpen = getComputedStyle(navList).display === "flex";
 
   if (socialsShare) {
-    if (socialsOpen) socialsShare.classList.add('active');
-    else socialsShare.classList.remove('active');
+    if (socialsOpen) socialsShare.classList.add("active");
+    else socialsShare.classList.remove("active");
   }
 
   if (burgerMenu) {
-    if (navOpen) burgerMenu.classList.add('active');
-    else burgerMenu.classList.remove('active');
+    if (navOpen) burgerMenu.classList.add("active");
+    else burgerMenu.classList.remove("active");
   }
 }
 
 socialsShare?.addEventListener("click", () => {
-  const isHidden = getComputedStyle(socialsList).display === 'none';
-  const isBurgerVisible = getComputedStyle(burgerMenu).display !== 'none';
-  const isNavOpen = getComputedStyle(navList).display === 'flex';
+  const isHidden = getComputedStyle(socialsList).display === "none";
+  const isBurgerVisible = getComputedStyle(burgerMenu).display !== "none";
+  const isNavOpen = getComputedStyle(navList).display === "flex";
 
   if (isBurgerVisible && isNavOpen) {
-    navList.style.display = 'none';
+    navList.style.display = "none";
   }
 
-  socialsList.style.display = isHidden ? 'flex' : 'none';
+  socialsList.style.display = isHidden ? "flex" : "none";
   updateButtonActiveStates();
 });
 
 burgerMenu?.addEventListener("click", () => {
-  const isHidden = getComputedStyle(navList).display === 'none';
-  const isSocialsVisible = getComputedStyle(socialsShare).display !== 'none';
-  const isSocialsOpen = getComputedStyle(socialsList).display === 'flex';
+  const isHidden = getComputedStyle(navList).display === "none";
+  const isSocialsVisible = getComputedStyle(socialsShare).display !== "none";
+  const isSocialsOpen = getComputedStyle(socialsList).display === "flex";
 
   if (isSocialsVisible && isSocialsOpen) {
-    socialsList.style.display = 'none';
+    socialsList.style.display = "none";
   }
 
-  navList.style.display = isHidden ? 'flex' : 'none';
+  navList.style.display = isHidden ? "flex" : "none";
   updateButtonActiveStates();
 });
 
@@ -56,7 +56,7 @@ document.addEventListener("click", (event) => {
       socialsShare.contains(target) || socialsList.contains(target);
 
     if (isSocialsVisible && isSocialsOpen && !clickedInsideSocials) {
-      socialsList.style.display = 'none';
+      socialsList.style.display = "none";
     }
   }
 
@@ -66,44 +66,47 @@ document.addEventListener("click", (event) => {
     const clickedInsideBurger =
       burgerMenu.contains(target) || navList.contains(target);
 
-    if (isBurgerVisible && isNavOpen && !clickedInsideBurger) {
-      navList.style.display = 'none';
+    if (
+      isBurgerVisible &&
+      isNavOpen &&
+      (!clickedInsideBurger || target.closest(".nav-list a"))
+    ) {
+      navList.style.display = "none";
     }
   }
   updateButtonActiveStates();
 });
 
 window.addEventListener("resize", () => {
-  const isSocialsButtonVisible = getComputedStyle(socialsShare).display !== 'none';
-  const isBurgerVisible = getComputedStyle(burgerMenu).display !== 'none';
+  const isSocialsButtonVisible =
+    getComputedStyle(socialsShare).display !== "none";
+  const isBurgerVisible = getComputedStyle(burgerMenu).display !== "none";
 
   if (!isSocialsButtonVisible) {
-    socialsList.style.display = '';
+    socialsList.style.display = "";
   }
 
   if (!isBurgerVisible) {
-    navList.style.display = '';
+    navList.style.display = "";
   }
   updateButtonActiveStates();
 });
 
-const contactsList = document.querySelector('.contacts-list');
+const contactsList = document.querySelector(".contacts-list");
 
-contactsList.addEventListener('click', (event) => {
-  const li = event.target.closest('.contacts-item');
+contactsList.addEventListener("click", (event) => {
+  const li = event.target.closest(".contacts-item");
   if (!li || !contactsList.contains(li)) return;
 
-  const allItems = contactsList.querySelectorAll('.contacts-item');
+  const allItems = contactsList.querySelectorAll(".contacts-item");
 
-  if (li.classList.contains('active')) {
-    li.classList.remove('active');
+  if (li.classList.contains("active")) {
+    li.classList.remove("active");
   } else {
-    allItems.forEach(item => item.classList.remove('active'));
-    li.classList.add('active');
+    allItems.forEach((item) => item.classList.remove("active"));
+    li.classList.add("active");
   }
 });
-
-
 
 // HERO
 
@@ -297,11 +300,11 @@ const swiper2 = new Swiper(".swiper-2", {
   },
   breakpoints: {
     0: {
-      slidesPerView: 1
+      slidesPerView: 1,
     },
     577: {
-      slidesPerView: 3
-    }
+      slidesPerView: 3,
+    },
   },
   on: {
     slideChange: function () {
@@ -379,7 +382,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.5 }
+  { threshold: 0.5 },
 );
 
 counters.forEach((counter) => {
@@ -400,13 +403,13 @@ const swiper3 = new Swiper(".swiper-3", {
   },
   breakpoints: {
     0: {
-      slidesPerView: 1
+      slidesPerView: 1,
     },
     577: {
-      slidesPerView: 2
+      slidesPerView: 2,
     },
     769: {
-      slidesPerView: 3
+      slidesPerView: 3,
     },
   },
   on: {
@@ -692,12 +695,10 @@ paymentForm.addEventListener("submit", function (e) {
         const userName = localStorage.getItem("userName") || "there";
         const planName = localStorage.getItem("planName") || "your plan";
 
-        document.querySelector(
-          "#finalGreeting"
-        ).textContent = `Welcome aboard, ${userName}!`;
-        document.querySelector(
-          "#finalPlan"
-        ).innerHTML = `You’ve successfully subscribed to the <strong>${planName}</strong> plan.`;
+        document.querySelector("#finalGreeting").textContent =
+          `Welcome aboard, ${userName}!`;
+        document.querySelector("#finalPlan").innerHTML =
+          `You’ve successfully subscribed to the <strong>${planName}</strong> plan.`;
         modal7.classList.add("show");
         document.body.classList.add("no-scroll");
       }
@@ -800,7 +801,7 @@ function renderModalContent(article) {
   const rawText = article.text;
   const formattedHTML = formatTextWithParagraphs(rawText);
   modal.querySelector(".modal-blog-article-date").textContent = formatDate(
-    article.date
+    article.date,
   );
   modal.querySelector(".blog-author").textContent = `By ${article.author}`;
   modal.querySelector(".blog-theme").textContent = article.category;
@@ -819,7 +820,7 @@ function renderMainArticle(article) {
   clone.style.display = "";
 
   clone.querySelector(".blog-main-article-date").textContent = formatDate(
-    article.date
+    article.date,
   );
   clone.querySelector(".blog-author").textContent = `By ${article.author}`;
   clone.querySelector(".blog-theme").textContent = article.category;
@@ -847,7 +848,7 @@ function renderListArticles(articles) {
     clone.style.display = "";
 
     clone.querySelector(".blog-article-date").textContent = formatDate(
-      article.date
+      article.date,
     );
     clone.querySelector(".blog-author").textContent = `By ${article.author}`;
     clone.querySelector(".blog-theme").textContent = article.category;
@@ -927,7 +928,7 @@ document.querySelectorAll("[data-close]").forEach((btn) => {
     document.body.classList.remove("no-scroll");
 
     const passwordInput = modal.querySelector(
-      'input[type="text"][name="password"], input[type="password"][name="password"]'
+      'input[type="text"][name="password"], input[type="password"][name="password"]',
     );
     const toggleBtn = modal.querySelector(".modal-form-eye");
     if (passwordInput && toggleBtn) {

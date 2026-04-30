@@ -1521,12 +1521,14 @@ iframe {
 }
 
 .testimonials-reviews {
+  display: grid;
   max-width: 59.5rem;
   width: 100%;
+  overflow: hidden;
 }
 
 .testimonials-review {
-  display: none;
+  grid-area: 1 / 1;
 
   width: 100%;
   padding: var(--size-4xl) 0 var(--size-2xl);
@@ -1535,10 +1537,20 @@ iframe {
   font-family: var(--font-accent);
   font-size: var(--fs-about-span);
   line-height: var(--lh-sm);
+
+  opacity: 0;
+  transform: translateY(0.625rem);
+  pointer-events: none;
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
 }
 
 .testimonials-review.active {
-  display: block;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
 }
 
 .testimonials-persons-block {
@@ -3263,6 +3275,14 @@ input[type="checkbox"] {
   .projects-item-content {
     opacity: 1;
     visibility: visible;
+  }
+}
+
+/* --- ACCESSIBILITY QUERIES --- */
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonials-review {
+    transition: none;
   }
 }
 

@@ -2591,7 +2591,7 @@ iframe {
 }
 
 .modal-services {
-  width: 92%;
+  width: 92vw;
   max-width: 72rem;
   
   padding: var(--size-4xl);
@@ -2654,7 +2654,7 @@ iframe {
 }
 
 .modal-full-service {
-  width: 71.88rem;
+  width: 92vw;
   height: 95vh;
   padding: 4rem 6rem;
 
@@ -2699,20 +2699,19 @@ iframe {
 }
 
 .full-service-content-container {
-  height: 64vh;
   padding-right: var(--size-md);
 
   overflow-y: auto;
 }
 
-.full-service-content-container::-webkit-scrollbar,
+.modal-full-service::-webkit-scrollbar,
 .modal-services::-webkit-scrollbar,
 .blog-article-content-text::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar {
   width: var(--size-2xs);
 }
 
-.full-service-content-container::-webkit-scrollbar-thumb,
+.modal-full-service::-webkit-scrollbar-thumb,
 .modal-services::-webkit-scrollbar-thumb,
 .blog-article-content-text::-webkit-scrollbar-thumb,
 .modal-team-list::-webkit-scrollbar-thumb {
@@ -2721,7 +2720,7 @@ iframe {
   background: var(--accent);
 }
 
-.full-service-content-container::-webkit-scrollbar-thumb:hover,
+.modal-full-service::-webkit-scrollbar-thumb:hover,
 .modal-services::-webkit-scrollbar-thumb:hover,
 .blog-article-content-text::-webkit-scrollbar-thumb:hover,
 .modal-team-list::-webkit-scrollbar-thumb:hover {
@@ -2743,7 +2742,7 @@ iframe {
 .full-service-button-wrapper {
   display: flex;
   flex-direction: row;
-  gap: 19.625rem;
+  gap: calc((100% / 2) - 7.5rem);
 }
 
 .modal-project {
@@ -3615,9 +3614,8 @@ input[type="checkbox"] {
   }
 
   .modal-services {
-    width: 98%;
+    width: 98vw;
   }
-
 }
 
 /* --- TABLET (<=62rem) --- */
@@ -3962,6 +3960,18 @@ input[type="checkbox"] {
   .footer-lower > div:nth-child(3) {
     margin-right: var(--size-xl);
   }
+
+  .modal-full-service {
+    width: 98vw;
+    height: 98vh;
+    padding: var(--size-2xl) 4rem;
+  }
+
+  .full-service-content-wrapper {
+    gap: var(--size-2xl);
+
+    margin-bottom: var(--size-2xl);
+  }
 }
 
 /* --- MOBILE (<48rem) --- */
@@ -4255,6 +4265,15 @@ input[type="checkbox"] {
   .modal-services {
     max-width: 23.5rem;
   }
+
+  .full-service-title {
+    margin-bottom: var(--size-xl);
+  }
+
+  .full-service-content-wrapper {
+    flex-direction: column-reverse;
+  }
+
 }
 
 /* --- MOBILE (<=36rem) --- */
@@ -4755,5 +4774,9 @@ input[type="checkbox"] {
   .close-icon {
     top: var(--size-xs);
     right: var(--size-xs);
+  }
+
+  .modal-full-service {
+    padding: var(--size-2xl);
   }
 }

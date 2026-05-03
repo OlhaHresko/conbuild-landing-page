@@ -2655,6 +2655,7 @@ iframe {
 
 .modal-full-service {
   width: 92vw;
+  max-width: 72rem;
   height: 95vh;
   padding: 4rem 6rem;
 
@@ -2746,7 +2747,8 @@ iframe {
 }
 
 .modal-project {
-  width: 106.25rem;
+  width: 92vw;
+  max-width: 72rem;
   max-height: 95vh;
   padding: 4rem 6rem;
 

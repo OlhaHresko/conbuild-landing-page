@@ -2707,6 +2707,7 @@ iframe {
 
 .modal-full-service::-webkit-scrollbar,
 .modal-services::-webkit-scrollbar,
+.modal-project::-webkit-scrollbar,
 .blog-article-content-text::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar {
   width: var(--size-2xs);
@@ -2714,6 +2715,7 @@ iframe {
 
 .modal-full-service::-webkit-scrollbar-thumb,
 .modal-services::-webkit-scrollbar-thumb,
+.modal-project::-webkit-scrollbar-thumb,
 .blog-article-content-text::-webkit-scrollbar-thumb,
 .modal-team-list::-webkit-scrollbar-thumb {
   border-radius: var(--radius-xs);
@@ -2723,6 +2725,7 @@ iframe {
 
 .modal-full-service::-webkit-scrollbar-thumb:hover,
 .modal-services::-webkit-scrollbar-thumb:hover,
+.modal-project::-webkit-scrollbar-thumb,
 .blog-article-content-text::-webkit-scrollbar-thumb:hover,
 .modal-team-list::-webkit-scrollbar-thumb:hover {
   background: var(--accent-hover);

@@ -3621,6 +3621,15 @@ input[type="checkbox"] {
   .modal-services {
     width: 98vw;
   }
+
+  .modal-project {
+    width: 98vw;
+    padding: var(--size-2xl) 4rem;
+  }
+
+  .modal-project-wrapper {
+    gap: var(--size-2xl);
+  }
 }
 
 /* --- TABLET (<=62rem) --- */
@@ -3976,6 +3985,10 @@ input[type="checkbox"] {
     gap: var(--size-2xl);
 
     margin-bottom: var(--size-2xl);
+  }
+
+  .modal-project-wrapper {
+    flex-direction: column;
   }
 }
 
@@ -4783,5 +4796,13 @@ input[type="checkbox"] {
 
   .modal-full-service {
     padding: var(--size-2xl);
+  }
+
+  .modal-project {
+    padding: var(--size-2xl);
+  }
+
+  .modal-project-button {
+    margin: 0 auto;
   }
 }

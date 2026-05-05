@@ -2827,7 +2827,8 @@ iframe {
   justify-content: center;
   align-items: center;
 
-  width: 100rem;
+  width: 92vw;
+  max-width: 100rem;
   max-height: 95vh;
   padding: var(--size-2xl) 5rem;
 }
@@ -3629,6 +3630,15 @@ input[type="checkbox"] {
 
   .modal-project-wrapper {
     gap: var(--size-2xl);
+  }
+
+  .modal-team-list {
+    column-gap: var(--size-2xl);
+    row-gap: var(--size-2xl);
+  }
+
+  .modal-team-item {
+    width: calc((100% - (var(--size-2xl) * 3)) / 4);
   }
 }
 

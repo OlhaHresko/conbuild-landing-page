@@ -816,7 +816,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: var(--fs-lg);
+  font-size: clamp(1.125rem, 0.9624rem + 0.8671vw, 1.5rem);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-md);
   text-decoration: underline;
@@ -824,6 +824,7 @@ video {
 
 .service-descr {
   color: var(--bg-color);
+  font-size: var(--fs-body);
 }
 
 /* --------- ABOUT --------- */

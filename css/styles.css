@@ -2764,7 +2764,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: var(--fs-2xl);
+  font-size: var(--fs-blog-main-article-title);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-sm);
 }

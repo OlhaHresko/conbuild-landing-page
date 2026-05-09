@@ -2868,7 +2868,7 @@ iframe {
 .modal-team-name {
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.125rem, 0.9167rem + 1.1111vw, 1.75rem);
+  font-size: clamp(1.125rem, 0.9605rem + 0.8772vw, 1.75rem);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-md);
   text-align: center;

@@ -2549,10 +2549,7 @@ iframe {
 }
 
 .blog-article-content-text {
-  max-height: 56vh;
   padding-right: var(--size-sm);
-
-  overflow-y: auto;
 }
 
 .modal-blog-article-pic {
@@ -2710,7 +2707,6 @@ iframe {
 .modal-services::-webkit-scrollbar,
 .modal-project::-webkit-scrollbar,
 .modal-blog::-webkit-scrollbar,
-.blog-article-content-text::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar {
   width: var(--size-2xs);
 }
@@ -2719,7 +2715,6 @@ iframe {
 .modal-services::-webkit-scrollbar-thumb,
 .modal-project::-webkit-scrollbar-thumb,
 .modal-blog::-webkit-scrollbar-thumb,
-.blog-article-content-text::-webkit-scrollbar-thumb,
 .modal-team-list::-webkit-scrollbar-thumb {
   border-radius: var(--radius-xs);
 
@@ -2730,7 +2725,6 @@ iframe {
 .modal-services::-webkit-scrollbar-thumb:hover,
 .modal-project::-webkit-scrollbar-thumb,
 .modal-blog::-webkit-scrollbar-thumb,
-.blog-article-content-text::-webkit-scrollbar-thumb:hover,
 .modal-team-list::-webkit-scrollbar-thumb:hover {
   background: var(--accent-hover);
 }
@@ -3649,6 +3643,25 @@ input[type="checkbox"] {
   .modal-team-item {
     width: calc((100% - (var(--size-2xl) * 3)) / 4);
   }
+
+  .modal-blog {
+    padding: var(--size-2xl) 4rem;
+  }
+
+  .blog-article-content {
+    gap: var(--size-2xl);
+
+    margin-bottom: var(--size-2xl);
+  }
+
+  .modal-blog-article-paragraph {
+    margin-bottom: var(--size-md);
+  }
+
+  .modal-blog-article-date {
+    top: var(--size-2xl);
+    right: 4rem;
+  }
 }
 
 /* --- TABLET (<=62rem) --- */
@@ -4028,6 +4041,26 @@ input[type="checkbox"] {
 
   .modal-team-item {
     width: calc((100% - (var(--size-2xl) * 2)) / 3);
+  }
+
+  .modal-blog {
+    padding: var(--size-2xl);
+  }
+
+  .blog-article-content {
+    flex-direction: column;
+    gap: var(--size-xl);
+
+    margin-top: 0;
+  }
+
+  .modal-blog-article-date {
+    top: 9rem;
+    right: var(--size-4xl);
+  }
+
+  .modal-blog-article-pic {
+    max-width: 100%;
   }
 }
 

@@ -4044,6 +4044,8 @@ input[type="checkbox"] {
   }
 
   .modal-blog {
+    width: 98vw;
+    max-width: 44rem;
     padding: var(--size-2xl);
   }
 
@@ -4051,6 +4053,7 @@ input[type="checkbox"] {
     flex-direction: column;
     gap: var(--size-xl);
 
+    max-width: 40rem;
     margin-top: 0;
   }
 
@@ -4920,5 +4923,20 @@ input[type="checkbox"] {
 
   .modal-team-position {
     line-height: var(--lh-xs);
+  }
+
+  .modal-blog {
+    padding-top: var(--size-4xl);
+  }
+
+  .modal-blog-article-date {
+    top: 0;
+    right: var(--size-2xl);
+
+    width: var(--size-4xl);
+    height: var(--size-4xl);
+    padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+    
+    font-size: 10px;
   }
 }

@@ -2287,7 +2287,7 @@ iframe {
 
 .sign-up-form:has(input:focus) .sign-up-label,
 .sign-up-form:has(input:not(:placeholder-shown)) .sign-up-label {
-  transform: translateY(-2rem);
+  transform: translateY(-2.5rem);
 }
 
 .sign-up-input:focus {
@@ -2471,6 +2471,14 @@ iframe {
   cursor: pointer;
 }
 
+.modal-subscribe {
+  max-width: 98vw;
+  max-height: 95vh;
+  padding: 2rem 4rem;
+
+  overflow-y: auto;
+}
+
 .modal-subscribe-title {
   margin-bottom: var(--size-sm);
 
@@ -2493,14 +2501,14 @@ iframe {
 }
 
 .modal-subscribe-text {
-  font-size: var(--fs-sm);
+  font-size: clamp(1rem, 0.9199rem + 0.4274vw, 1.125rem);
 }
 
 .modal-subscribe-span {
   margin-bottom: var(--size-2xl);
 
   color: var(--accent);
-  font-size: var(--fs-sm);
+  font-size: clamp(1rem, 0.9199rem + 0.4274vw, 1.125rem);
   font-style: italic;
 }
 
@@ -2707,6 +2715,7 @@ iframe {
 .modal-services::-webkit-scrollbar,
 .modal-project::-webkit-scrollbar,
 .modal-blog::-webkit-scrollbar,
+.modal-subscribe::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar {
   width: var(--size-2xs);
 }
@@ -2715,6 +2724,7 @@ iframe {
 .modal-services::-webkit-scrollbar-thumb,
 .modal-project::-webkit-scrollbar-thumb,
 .modal-blog::-webkit-scrollbar-thumb,
+.modal-subscribe::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar-thumb {
   border-radius: var(--radius-xs);
 
@@ -2725,6 +2735,7 @@ iframe {
 .modal-services::-webkit-scrollbar-thumb:hover,
 .modal-project::-webkit-scrollbar-thumb,
 .modal-blog::-webkit-scrollbar-thumb,
+.modal-subscribe::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar-thumb:hover {
   background: var(--accent-hover);
 }

@@ -3979,12 +3979,16 @@ input[type="checkbox"] {
 
   .sign-up-wrapper {
     height: fit-content;
-    padding: var(--size-3xl);
+    padding: var(--size-3xl) var(--size-xl);
   }
 
   .sign-up-cta {
     width: fit-content;
     max-width: 50%;
+  }
+
+  .sign-up-form {
+    width: 50%;
   }
 
   .sign-up-input {
@@ -4350,8 +4354,12 @@ input[type="checkbox"] {
     padding: var(--size-3xl) var(--size-2xl);
   }
 
+   .sign-up-cta {
+    max-width: 40%;
+   }
+
   .sign-up-form {
-    flex: 1 1 30%;
+    width: 70%;
   }
 
   .sign-up-input {
@@ -4847,6 +4855,9 @@ input[type="checkbox"] {
 
   .sign-up-wrapper {
     flex-direction: column;
+    gap: var(--size-3xl);
+
+    padding: var(--size-3xl) var(--size-lg);
   }
 
   .sign-up-cta {
@@ -4856,11 +4867,13 @@ input[type="checkbox"] {
   }
 
   .sign-up-form {
-    width: 90%;
+    width: 100%;
   }
 
   .sign-up-input {
     width: 100%;
+
+    font-size: 0.75rem;
   }
 
   .footer-lower {

@@ -23,6 +23,7 @@
   --fs-hero-title: clamp(2.375rem, -0.8393rem + 8.9286vw, 9.875rem);
   --fs-section-title: clamp(1.875rem, 1.4821rem + 1.9643vw, 3.25rem);
   --fs-section-description: clamp(0.875rem, 0.6964rem + 0.8929vw, 1.5rem);
+  --fs-service-name: clamp(1.125rem, 0.9624rem + 0.8671vw, 1.5rem);
   --fs-about-span: clamp(1rem, 0.7143rem + 1.4286vw, 2rem);
   --fs-swiper-second: clamp(1.375rem, 1.1964rem + 0.8929vw, 2rem);
   --fs-projects-name: clamp(1.125rem, 0.875rem + 1.25vw, 2rem);
@@ -34,6 +35,9 @@
   --fs-blog-main-article-date: clamp(0.9375rem, 0.7768rem + 0.8036vw, 1.5rem);
   --fs-blog-main-article-title: clamp(1.625rem, 1.5179rem + 0.5357vw, 2rem);
   --fs-footer-rights: clamp(0.75rem, 0.6786rem + 0.3571vw, 1rem);
+  --fs-modal-subscribe: clamp(1rem, 0.9199rem + 0.4274vw, 1.125rem);
+  --fs-modal-team-name: clamp(1.125rem, 0.9605rem + 0.8772vw, 1.75rem);
+  --fs-modal-team-position: clamp(1rem, 0.8916rem + 0.578vw, 1.25rem);
   /* --- STATIC FONT SIZES --- */
   --fs-2xs: 0.875rem;
   --fs-xs: 1rem;
@@ -816,7 +820,7 @@ video {
 
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: clamp(1.125rem, 0.9624rem + 0.8671vw, 1.5rem);
+  font-size: var(--fs-service-name);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-md);
   text-decoration: underline;
@@ -2501,14 +2505,14 @@ iframe {
 }
 
 .modal-subscribe-text {
-  font-size: clamp(1rem, 0.9199rem + 0.4274vw, 1.125rem);
+  font-size: var(--fs-modal-subscribe);
 }
 
 .modal-subscribe-span {
   margin-bottom: var(--size-2xl);
 
   color: var(--accent);
-  font-size: clamp(1rem, 0.9199rem + 0.4274vw, 1.125rem);
+  font-size: var(--fs-modal-subscribe);
   font-style: italic;
 }
 
@@ -2876,7 +2880,7 @@ iframe {
 .modal-team-name {
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: clamp(1.125rem, 0.9605rem + 0.8772vw, 1.75rem);
+  font-size: var(--fs-modal-team-name);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-md);
   text-align: center;
@@ -2887,7 +2891,7 @@ iframe {
 }
 
 .modal-team-position {
-  font-size: clamp(1rem, 0.8916rem + 0.578vw, 1.25rem);
+  font-size: var(--fs-modal-team-position);
   text-align: center;
 }
 

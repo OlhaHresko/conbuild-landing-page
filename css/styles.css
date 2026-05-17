@@ -44,8 +44,7 @@
   --fs-sm: 1.125rem;
   --fs-md: 1.25rem;
   --fs-lg: 1.5rem;
-  --fs-xl: 1.75rem;
-  --fs-2xl: 2rem;
+  --fs-xl: 2rem;
   /* --- FONT WEIGHTS --- */
   --fw-normal: 400;
   --fw-medium: 500;
@@ -272,7 +271,7 @@ video {
 .logo-name {
   color: var(--bg-color);
   font-family: var(--font-accent);
-  font-size: var(--fs-2xl);
+  font-size: var(--fs-xl);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-2xs);
 }
@@ -2680,7 +2679,7 @@ iframe {
 
   color: var(--dark);
   font-family: var(--font-accent);
-  font-size: var(--fs-2xl);
+  font-size: var(--fs-xl);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-sm);
 }
@@ -2719,6 +2718,7 @@ iframe {
 .modal-services::-webkit-scrollbar,
 .modal-project::-webkit-scrollbar,
 .modal-blog::-webkit-scrollbar,
+.modal-pricing::-webkit-scrollbar,
 .modal-subscribe::-webkit-scrollbar,
 .modal-team-list::-webkit-scrollbar {
   width: var(--size-2xs);
@@ -2728,7 +2728,8 @@ iframe {
 .modal-services::-webkit-scrollbar-thumb,
 .modal-project::-webkit-scrollbar-thumb,
 .modal-blog::-webkit-scrollbar-thumb,
-.modal-subscribe::-webkit-scrollbar,
+.modal-pricing::-webkit-scrollbar-thumb,
+.modal-subscribe::-webkit-scrollbar-thumb,
 .modal-team-list::-webkit-scrollbar-thumb {
   border-radius: var(--radius-xs);
 
@@ -2737,9 +2738,10 @@ iframe {
 
 .modal-full-service::-webkit-scrollbar-thumb:hover,
 .modal-services::-webkit-scrollbar-thumb:hover,
-.modal-project::-webkit-scrollbar-thumb,
-.modal-blog::-webkit-scrollbar-thumb,
-.modal-subscribe::-webkit-scrollbar,
+.modal-project::-webkit-scrollbar-thumb:hover,
+.modal-blog::-webkit-scrollbar-thumb:hover,
+.modal-pricing::-webkit-scrollbar-thumb:hover,
+.modal-subscribe::-webkit-scrollbar-thumb:hover,
 .modal-team-list::-webkit-scrollbar-thumb:hover {
   background: var(--accent-hover);
 }
@@ -2930,7 +2932,7 @@ iframe {
   align-items: start;
 
   width: 43.75rem;
-  height: 36.25rem;
+  max-width: 98vw;
   max-height: 95vh;
   padding: 4rem 4rem var(--size-4xl);;
 
@@ -3019,7 +3021,6 @@ iframe {
 .modal-progress-descr.active::before {
   content: "";
   position: absolute;
-  top: 0;
   left: -1.25rem;
   top: 0.348rem;
 
@@ -4408,6 +4409,23 @@ input[type="checkbox"] {
   .modal-team-position {
     line-height: var(--lh-xs);
   }
+
+  .modal-pricing {
+    padding: 4rem var(--size-2xl) var(--size-4xl);
+  }
+
+  .modal-progress-bar {
+    gap: var(--size-lg);
+  }
+
+  .modal-progress-bar-first,
+  .modal-progress-bar-second,
+  .modal-progress-bar-third {
+    gap: var(--size-xs);
+
+    width: calc((100% - (var(--size-lg) * 2)) / 3);
+    min-width: 8rem;
+  }
 }
 
 /* --- MOBILE (<=36rem) --- */
@@ -4966,5 +4984,43 @@ input[type="checkbox"] {
     padding: 0.3rem 0.3rem 0.3rem 0.3rem;
     
     font-size: 10px;
+  }
+
+  .modal-pricing {
+    padding: var(--size-4xl) var(--size-lg) var(--size-2xl);
+  }
+
+  .modal-progress-bar {
+    margin-bottom: var(--size-md);
+  }
+
+  .modal-pricing-congratulations {
+    margin-bottom: var(--size-md);
+  }
+
+  .modal-progress-bar > * {
+    display: none;
+  }
+
+  .modal-progress-bar > *:has(.active) {
+    display: flex;
+
+    width: 70%;
+    margin: 0 auto;
+  }
+
+  .modal-progress-descr.active::before {
+    top: 0.2rem;
+  }
+
+  .modal-form-label {
+    flex-direction: column;
+    align-items: start;
+    gap: var(--size-sm);
+  }
+  
+  .modal-form-eye {
+    top: var(--size-2xl);
+    right: 0;
   }
 }

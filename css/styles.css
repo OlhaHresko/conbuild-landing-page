@@ -3170,6 +3170,7 @@ input:-webkit-autofill:active {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  gap: var(--size-md);
 }
 
 .modal-form-label-span.exp {
@@ -3214,7 +3215,7 @@ input:-webkit-autofill:active {
   display: flex;
   align-items: center;
 
-  font-size: var(--fs-xs);
+  font-size: var(--fs-footer-rights);
   line-height: var(--lh-md);
 }
 
@@ -5022,5 +5023,9 @@ input[type="checkbox"] {
   .modal-form-eye {
     top: var(--size-2xl);
     right: 0;
+  }
+
+  .modal-form-label-wrapper {
+    align-items: end;
   }
 }

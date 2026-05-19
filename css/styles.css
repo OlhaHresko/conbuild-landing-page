@@ -4427,6 +4427,10 @@ input[type="checkbox"] {
     width: calc((100% - (var(--size-lg) * 2)) / 3);
     min-width: 8rem;
   }
+
+  .modal-pricing.finish {
+    padding: 4rem var(--size-2xl) var(--size-4xl);
+  }
 }
 
 /* --- MOBILE (<=36rem) --- */
@@ -5027,5 +5031,9 @@ input[type="checkbox"] {
 
   .modal-form-label-wrapper {
     align-items: end;
+  }
+
+  .modal-pricing.finish {
+    padding: var(--size-4xl) var(--size-2xl);
   }
 }

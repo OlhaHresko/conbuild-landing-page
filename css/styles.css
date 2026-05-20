@@ -39,6 +39,8 @@
   --fs-modal-team-name: clamp(1.125rem, 0.9605rem + 0.8772vw, 1.75rem);
   --fs-modal-team-position: clamp(1rem, 0.8916rem + 0.578vw, 1.25rem);
   /* --- STATIC FONT SIZES --- */
+  --fs-4xs: 0.625rem;
+  --fs-3xs: 0.75rem;
   --fs-2xs: 0.875rem;
   --fs-xs: 1rem;
   --fs-sm: 1.125rem;
@@ -73,6 +75,7 @@
   --size-2xl: 2rem;
   --size-3xl: 2.5rem;
   --size-4xl: 3rem;
+  --size-5xl: 4rem;
   --size-front-loader: clamp(15rem, calc(45rem - (119rem - 100vw) * 3), 31.25rem);
   /* --- 04 BORDER RADIUS */
   --radius-xs: 0.125rem;
@@ -863,7 +866,7 @@ video {
   grid-template-columns: 52% 34%;
   gap: 5rem;
 
-  margin-bottom: 4rem;
+  margin-bottom: var(--size-5xl);
 }
 
 .about-text {
@@ -937,7 +940,7 @@ video {
 
   width: 100%;
   height: 20.75rem;
-  padding-bottom: 4rem;
+  padding-bottom: var(--size-5xl);
 }
 
 .swiper-slide.swiper-second {
@@ -1075,7 +1078,7 @@ video {
 }
 
 .status-title {
-  margin-bottom: 4rem;
+  margin-bottom: var(--size-5xl);
 }
 
 .status-list {
@@ -1136,7 +1139,7 @@ video {
 .container.container-projects {
   position: relative;
 
-  margin-bottom: 4rem;
+  margin-bottom: var(--size-5xl);
 }
 
 .projects-text {
@@ -1147,7 +1150,7 @@ video {
   position: absolute;
   display: flex;
   justify-content: center;
-  top: 4rem;
+  top: var(--size-5xl);
   right: 0;
 
   width: 10.5rem;
@@ -1763,7 +1766,7 @@ iframe {
 }
 
 .section-title.pricing-title {
-  margin-bottom: 4rem;
+  margin-bottom: var(--size-5xl);
 
   background-color: transparent;
 }
@@ -2477,7 +2480,7 @@ iframe {
 .modal-subscribe {
   max-width: 98vw;
   max-height: 95vh;
-  padding: 2rem 4rem;
+  padding: var(--size-2xl) var(--size-5xl);
 
   overflow-y: auto;
 }
@@ -2525,14 +2528,14 @@ iframe {
   width: 92vw;
   max-width: 72rem;
   max-height: 95vh;
-  padding: 4rem 6rem;
+  padding: var(--size-5xl) 6rem;
 
   overflow-y: auto;
 }
 
 .modal-blog-article-date {
   position: absolute;
-  top: 4rem;
+  top: var(--size-5xl);
   right: 6rem;
 
   width: 4.56rem;
@@ -2666,7 +2669,7 @@ iframe {
   width: 92vw;
   max-width: 72rem;
   height: 95vh;
-  padding: 4rem 6rem;
+  padding: var(--size-5xl) 6rem;
 
   overflow-y: auto;
 }
@@ -2768,7 +2771,7 @@ iframe {
   width: 92vw;
   max-width: 72rem;
   max-height: 95vh;
-  padding: 4rem 6rem;
+  padding: var(--size-5xl) 6rem;
 
   overflow-y: auto;
 }
@@ -2934,7 +2937,7 @@ iframe {
   width: 43.75rem;
   max-width: 98vw;
   max-height: 95vh;
-  padding: 4rem 4rem var(--size-4xl);;
+  padding: var(--size-5xl) var(--size-5xl) var(--size-4xl);
 
   font-family: var(--font-accent);
 
@@ -2990,7 +2993,6 @@ iframe {
 .modal-progress-descr.done::before {
   content: "";
   position: absolute;
-  top: 0;
   left: -1.25rem;
   top: var(--size-2xs);
 
@@ -3259,7 +3261,7 @@ input[type="checkbox"] {
 }
 
 .modal-pricing.finish {
-  padding: 4rem;
+  padding: var(--size-5xl);
 }
 
 .modal-pricing-image {
@@ -3640,7 +3642,7 @@ input[type="checkbox"] {
 
   .modal-project {
     width: 98vw;
-    padding: var(--size-2xl) 4rem;
+    padding: var(--size-2xl) var(--size-5xl);
   }
 
   .modal-project-wrapper {
@@ -3649,7 +3651,7 @@ input[type="checkbox"] {
 
   .modal-team {
     width: 98vw;
-    padding: var(--size-2xl) 4rem;
+    padding: var(--size-2xl) var(--size-5xl);
   }
 
   .modal-team-list {
@@ -3662,7 +3664,7 @@ input[type="checkbox"] {
   }
 
   .modal-blog {
-    padding: var(--size-2xl) 4rem;
+    padding: var(--size-2xl) var(--size-5xl);
   }
 
   .blog-article-content {
@@ -3677,7 +3679,7 @@ input[type="checkbox"] {
 
   .modal-blog-article-date {
     top: var(--size-2xl);
-    right: 4rem;
+    right: var(--size-5xl);
   }
 }
 
@@ -4031,7 +4033,7 @@ input[type="checkbox"] {
   .modal-full-service {
     width: 98vw;
     height: 98vh;
-    padding: var(--size-2xl) 4rem;
+    padding: var(--size-2xl) var(--size-5xl);
   }
 
   .full-service-content-wrapper {
@@ -4412,7 +4414,7 @@ input[type="checkbox"] {
   }
 
   .modal-pricing {
-    padding: 4rem var(--size-2xl) var(--size-4xl);
+    padding: var(--size-5xl) var(--size-2xl) var(--size-4xl);
   }
 
   .modal-progress-bar {
@@ -4429,7 +4431,7 @@ input[type="checkbox"] {
   }
 
   .modal-pricing.finish {
-    padding: 4rem var(--size-2xl) var(--size-4xl);
+    padding: var(--size-5xl) var(--size-2xl) var(--size-4xl);
   }
 }
 
@@ -4900,7 +4902,7 @@ input[type="checkbox"] {
   .sign-up-input {
     width: 100%;
 
-    font-size: 0.75rem;
+    font-size: var(--fs-3xs);
   }
 
   .footer-lower {
@@ -4988,7 +4990,7 @@ input[type="checkbox"] {
     height: var(--size-4xl);
     padding: 0.3rem 0.3rem 0.3rem 0.3rem;
     
-    font-size: 10px;
+    font-size: var(--fs-4xs);
   }
 
   .modal-pricing {

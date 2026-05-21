@@ -3497,6 +3497,10 @@ input[type="checkbox"] {
     display: none;
   }
 
+  .socials-list {
+    top: 3.4rem;
+  }
+
   .nav-list {
     padding-right: var(--size-lg);
   }
@@ -3748,7 +3752,8 @@ input[type="checkbox"] {
   }
 
   .socials-list {
-    border: none;
+    top: 3.5rem;
+    right: 0;
   }
 
   .phone {
@@ -4515,6 +4520,12 @@ input[type="checkbox"] {
 
   .socials-icon {
     fill: var(--bg-color);
+  }
+
+  .socials-list {
+    right: var(--size-4xl);
+
+    border: none;
   }
 
   .burger-menu {

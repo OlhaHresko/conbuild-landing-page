@@ -7,18 +7,25 @@ const navList = document.querySelector(".nav-list");
 
 function updateButtonActiveStates() {
   const socialsOpen = getComputedStyle(socialsList).display === "flex";
-  const navOpen = getComputedStyle(navList).display === "flex";
+  const burgerVisible = getComputedStyle(burgerMenu).display !== "none";
+  const navOpen = burgerVisible && getComputedStyle(navList).display === "flex";
 
   if (socialsShare) {
     if (socialsOpen) socialsShare.classList.add("active");
     else socialsShare.classList.remove("active");
+
+    socialsShare.setAttribute("aria-expanded", socialsOpen);
   }
 
   if (burgerMenu) {
     if (navOpen) burgerMenu.classList.add("active");
     else burgerMenu.classList.remove("active");
+
+    burgerMenu.setAttribute("aria-expanded", navOpen);
   }
 }
+
+updateButtonActiveStates();
 
 socialsShare?.addEventListener("click", () => {
   const isHidden = getComputedStyle(socialsList).display === "none";

@@ -33,7 +33,11 @@
       <div class="header-container">
         <div class="logo">
           <div class="logo-wrapper">
-            <img src="./assets/img/logo-bg.webp" alt="" class="logo-background" />
+            <img
+              src="./assets/img/logo-bg.webp"
+              alt=""
+              class="logo-background"
+            />
           </div>
           <a href="/" class="logo-link">
             <img src="./assets/img/logo.webp" alt="logo" class="logo-pic" />
@@ -84,17 +88,29 @@
                 >
               </li>
             </ul>
-            <button type="button" class="socials-share">
+            <button
+              type="button"
+              class="socials-share"
+              aria-controls="socials-dropdown"
+              aria-expanded="false"
+              aria-label="Share"
+            >
               <svg width="18px" height="18px" class="socials-icon share">
                 <use href="./assets/sprite.svg#icon-share"></use>
               </svg>
             </button>
-            <button type="button" class="burger-menu">
+            <button
+              type="button"
+              class="burger-menu"
+              aria-controls="main-navigation"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
               <svg width="20px" height="20px">
                 <use href="./assets/sprite.svg#icon-burger-menu"></use>
               </svg>
             </button>
-            <ul class="socials-list">
+            <ul class="socials-list" id="socials-dropdown">
               <li class="socials-item">
                 <a
                   href="https://www.facebook.com/"
@@ -149,7 +165,7 @@
               </li>
             </ul>
           </div>
-          <nav class="nav-list">
+          <nav class="nav-list" id="main-navigation">
             <a href="#hero" class="nav-link active">Home</a>
             <a href="#about" class="nav-link">About</a>
             <a href="#projects" class="nav-link">Projects</a>
@@ -720,10 +736,16 @@
             </div>
             <div>
               <picture>
-                <source 
-                media="(max-width: 36rem)" 
-                srcset="./assets/img/quote-line.webp">
-                <img class="testimonials-quote-line" src="./assets/img/quote.webp" alt="" role="presentation" />
+                <source
+                  media="(max-width: 36rem)"
+                  srcset="./assets/img/quote-line.webp"
+                />
+                <img
+                  class="testimonials-quote-line"
+                  src="./assets/img/quote.webp"
+                  alt=""
+                  role="presentation"
+                />
               </picture>
             </div>
             <div class="testimonials-photos">

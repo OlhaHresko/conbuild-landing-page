@@ -76,7 +76,11 @@
   --size-3xl: 2.5rem;
   --size-4xl: 3rem;
   --size-5xl: 4rem;
-  --size-front-loader: clamp(15rem, calc(45rem - (119rem - 100vw) * 3), 31.25rem);
+  --size-front-loader: clamp(
+    15rem,
+    calc(45rem - (119rem - 100vw) * 3),
+    31.25rem
+  );
   /* --- 04 BORDER RADIUS */
   --radius-xs: 0.125rem;
   --radius-sm: 0.25rem;
@@ -1751,7 +1755,7 @@ iframe {
   padding-top: 4.5rem;
   padding-bottom: 4.5rem;
   margin-bottom: 4.5rem;
-  
+
   background-color: var(--status-items);
   background-image: url(../assets/img/map.webp);
   background-repeat: no-repeat;
@@ -1761,7 +1765,7 @@ iframe {
 
 .pricing-container {
   margin-bottom: 0;
-  
+
   text-align: center;
 }
 
@@ -1879,7 +1883,7 @@ iframe {
   height: var(--size-4xl);
 
   fill: var(--dark);
-  
+
   transition: fill var(--transition);
 }
 
@@ -2605,7 +2609,7 @@ iframe {
 .modal-services {
   width: 92vw;
   max-width: 72rem;
-  
+
   padding: var(--size-4xl);
 
   overflow-y: auto;
@@ -3586,9 +3590,9 @@ input[type="checkbox"] {
     margin-bottom: var(--size-4xl);
   }
 
-   .team-descr {
+  .team-descr {
     margin-bottom: var(--size-md);
-   }
+  }
 
   .team-members {
     min-width: 12.6rem;
@@ -3789,7 +3793,7 @@ input[type="checkbox"] {
   }
 
   .button {
-    padding: var(--size-md) var(--size-xl);;
+    padding: var(--size-md) var(--size-xl);
   }
 
   .front-loader {
@@ -4367,9 +4371,9 @@ input[type="checkbox"] {
     padding: var(--size-3xl) var(--size-2xl);
   }
 
-   .sign-up-cta {
+  .sign-up-cta {
     max-width: 40%;
-   }
+  }
 
   .sign-up-form {
     width: 70%;
@@ -4492,7 +4496,7 @@ input[type="checkbox"] {
     font-size: var(--fs-md);
   }
 
- .logo-wrapper {
+  .logo-wrapper {
     display: none;
   }
 
@@ -4553,7 +4557,7 @@ input[type="checkbox"] {
     flex-direction: column;
     align-items: end;
 
-    padding: var(--size-xs) var(--size-2xl) var(--size-2xl);;
+    padding: var(--size-xs) var(--size-2xl) var(--size-2xl);
 
     background-color: var(--dark);
   }
@@ -4600,7 +4604,7 @@ input[type="checkbox"] {
 
   .hero-descr {
     max-width: 80vw;
-    margin: 0 auto var(--size-xl);;
+    margin: 0 auto var(--size-xl);
   }
 
   .hero-portrait {
@@ -5000,7 +5004,7 @@ input[type="checkbox"] {
     width: var(--size-4xl);
     height: var(--size-4xl);
     padding: 0.3rem 0.3rem 0.3rem 0.3rem;
-    
+
     font-size: var(--fs-4xs);
   }
 
@@ -5036,7 +5040,7 @@ input[type="checkbox"] {
     align-items: start;
     gap: var(--size-sm);
   }
-  
+
   .modal-form-eye {
     top: var(--size-2xl);
     right: 0;

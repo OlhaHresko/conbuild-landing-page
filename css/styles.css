@@ -1459,6 +1459,7 @@ iframe {
 .custom-play-icon {
   position: relative;
   z-index: 10;
+  left: 0.15rem;
 
   width: var(--size-xl);
   height: var(--size-2xl);
@@ -3877,11 +3878,6 @@ input[type="checkbox"] {
     margin-bottom: var(--size-4xl);
   }
 
-  .custom-play-button {
-    width: 5rem;
-    height: 5rem;
-  }
-
   .testimonials-text {
     max-width: 27.5rem;
   }
@@ -4207,13 +4203,13 @@ input[type="checkbox"] {
   }
 
   .custom-play-button {
-    width: 4.375rem;
-    height: 4.375rem;
+    width: 4.8rem;
+    height: 4.8rem;
   }
 
   .custom-play-icon {
-    width: var(--size-md);
-    height: var(--size-xl);
+    width: 1.1rem;
+    height: var(--size-4xl);
   }
 
   .testimonials-main {
@@ -4708,16 +4704,6 @@ input[type="checkbox"] {
   .process-button {
     width: 100%;
     height: var(--size-3xl);
-  }
-
-  .custom-play-button {
-    width: var(--size-3xl);
-    height: var(--size-3xl);
-  }
-
-  .custom-play-icon {
-    width: var(--size-sm);
-    height: 1.06rem;
   }
 
   .testimonials::before {

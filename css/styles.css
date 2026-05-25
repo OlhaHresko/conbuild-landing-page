@@ -1654,6 +1654,10 @@ iframe {
 
 /* --------- TEAM --------- */
 
+#team {
+  scroll-margin-top: 9rem;
+}
+
 .team {
   position: relative;
 }
@@ -1751,6 +1755,10 @@ iframe {
 }
 
 /* --------- PRICING --------- */
+
+#pricing {
+  scroll-margin-top: 9rem;
+}
 
 .pricing {
   padding-top: 4.5rem;
@@ -3695,6 +3703,10 @@ input[type="checkbox"] {
 /* --- TABLET (<=62rem) --- */
 
 @media (width <= 62rem) {
+  [id] {
+    scroll-margin-top: 11rem;
+  }
+
   .logo-wrapper {
     left: -17rem;
   }
@@ -3916,6 +3928,10 @@ input[type="checkbox"] {
     min-width: 11.3rem;
   }
 
+  #pricing {
+    scroll-margin-top: 8rem;
+  }
+
   .pricing {
     padding-top: var(--size-3xl);
     padding-bottom: var(--size-3xl);
@@ -4008,6 +4024,10 @@ input[type="checkbox"] {
     min-width: 15.625rem;
   }
 
+  #contact {
+    scroll-margin-top: 8rem;
+  }
+
   .footer-lower {
     flex-wrap: wrap;
     justify-content: center;
@@ -4098,6 +4118,10 @@ input[type="checkbox"] {
 /* --- MOBILE (<48rem) --- */
 
 @media (width <= 48rem) {
+  [id] {
+    scroll-margin-top: 9rem;
+  }
+
   .header {
     height: 7.06rem;
   }
@@ -4288,6 +4312,10 @@ input[type="checkbox"] {
     max-width: 12.5rem;
   }
 
+  #pricing {
+    scroll-margin-top: 7rem;
+  }
+
   .pricing {
     padding-top: var(--size-2xl);
     padding-bottom: var(--size-2xl);
@@ -4379,6 +4407,10 @@ input[type="checkbox"] {
     min-width: 12.5rem;
   }
 
+  #contact {
+    scroll-margin-top: 7rem;
+  }
+
   .footer-text {
     width: 18.75rem;
   }
@@ -4446,6 +4478,10 @@ input[type="checkbox"] {
   .container {
     margin-bottom: var(--size-4xl);
     padding-inline: var(--size-md);
+  }
+
+  [id] {
+    scroll-margin-top: 5rem;
   }
 
   .header {
@@ -4756,6 +4792,10 @@ input[type="checkbox"] {
     width: 57%;
   }
 
+  #team {
+    scroll-margin-top: 5rem;
+  }
+
   .team::before {
     display: none;
 
@@ -4799,6 +4839,10 @@ input[type="checkbox"] {
 
   .team-member-position {
     text-align: center;
+  }
+
+  #pricing {
+    scroll-margin-top: var(--size-5xl);
   }
 
   .pricing {
@@ -4904,6 +4948,10 @@ input[type="checkbox"] {
     width: 100%;
 
     font-size: var(--fs-3xs);
+  }
+
+  #contact {
+    scroll-margin-top: 3.5rem;
   }
 
   .footer-lower {

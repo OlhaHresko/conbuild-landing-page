@@ -4931,7 +4931,7 @@ input[type="checkbox"] {
     flex-direction: column;
     gap: var(--size-3xl);
 
-    padding: var(--size-3xl) var(--size-lg);
+    padding: var(--size-3xl) var(--size-sm);
   }
 
   .sign-up-cta {

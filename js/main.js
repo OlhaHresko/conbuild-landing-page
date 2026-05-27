@@ -170,6 +170,14 @@ const servicesListContainer = document.querySelector(".modal-services-list");
 const serviceTemplate = document.getElementById("modal-services-template");
 let allServices = [];
 
+function resetModalScroll(modal) {
+  modal.scrollTop = 0;
+
+  modal.querySelectorAll("*").forEach((element) => {
+    element.scrollTop = 0;
+  });
+}
+
 function renderFullServiceModal(service) {
   const modal = document.querySelector("#modal2");
   const formattedText = formatTextWithParagraphs(service.text);
@@ -180,6 +188,7 @@ function renderFullServiceModal(service) {
   modal.querySelector(".full-service-img").src = service.image;
   modal.querySelector(".full-service-text").innerHTML = formattedText;
   modal.classList.add("show");
+  resetModalScroll(modal);
   document.body.classList.add("no-scroll");
 }
 
@@ -267,6 +276,7 @@ document.addEventListener("click", function (event) {
 
   if (modalToOpen) {
     modalToOpen.classList.add("show");
+    resetModalScroll(modalToOpen);
     document.body.classList.add("no-scroll");
 
     const serviceId = target.dataset.serviceId;
@@ -471,6 +481,7 @@ function renderProjectModal(project) {
   modal.querySelector(".modal-project-features").innerHTML = formattedFeatures;
   modal.querySelector(".modal-project-text").innerHTML = formattedText;
   modal.classList.add("show");
+  resetModalScroll(modal);
   document.body.classList.add("no-scroll");
 }
 
@@ -675,6 +686,7 @@ planForm.addEventListener("submit", function (e) {
       const modal6 = document.querySelector("#modal6");
       if (modal6) {
         modal6.classList.add("show");
+        resetModalScroll(modal6);
         document.body.classList.add("no-scroll");
       }
     }, 50);
@@ -707,6 +719,7 @@ paymentForm.addEventListener("submit", function (e) {
         document.querySelector("#finalPlan").innerHTML =
           `You’ve successfully subscribed to the <strong>${planName}</strong> plan.`;
         modal7.classList.add("show");
+        resetModalScroll(modal7);
         document.body.classList.add("no-scroll");
       }
     }, 50);
@@ -818,6 +831,7 @@ function renderModalContent(article) {
   modal.querySelector(".blog-article-text").innerHTML = formattedHTML;
   modal.querySelector(".modal-blog-article-pic").src = article.coverImage;
   modal.classList.add("show");
+  resetModalScroll(modal);
   document.body.classList.add("no-scroll");
 }
 
@@ -919,6 +933,7 @@ form.addEventListener("submit", (event) => {
 
     if (modal) {
       modal.classList.add("show");
+      resetModalScroll(modal);
       document.body.classList.add("no-scroll");
     }
 

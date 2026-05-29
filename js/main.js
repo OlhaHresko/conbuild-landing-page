@@ -187,16 +187,19 @@ function renderFullServiceModal(service) {
     service.description;
   modal.querySelector(".full-service-img").src = service.image;
   modal.querySelector(".full-service-text").innerHTML = formattedText;
-  modal.classList.add("show");
-  resetModalScroll(modal);
-  document.body.classList.add("no-scroll");
 }
 
 document.querySelectorAll(".swiper-slide").forEach((slide) => {
-  slide.addEventListener("click", () => {
+  slide.addEventListener("click", (event) => {
     const id = slide.dataset.serviceId;
     const service = allServices.find((s) => s.id === id);
-    if (service) renderFullServiceModal(service);
+
+    if (service) {
+      renderFullServiceModal(service);
+
+      const modal = document.querySelector("#modal2");
+      openModal(modal, event.currentTarget);
+    }
   });
 });
 
@@ -211,7 +214,8 @@ function renderListServices(services) {
       service.description;
     clone.querySelector(".modal-services-img").src = service.image;
 
-    clone.dataset.serviceId = service.id;
+    clone.querySelector(".modal-services-button").dataset.serviceId =
+      service.id;
 
     servicesListContainer.appendChild(clone);
     serviceTemplate.remove();
@@ -233,7 +237,83 @@ fetch("./assets/data/services.json")
     console.error("Error loading articles:", error);
   });
 
-function closeAllModals() {
+function getFocusableElements(modal) {
+  const selector = [
+    "a[href]",
+    "area[href]",
+    "input:not([disabled]):not([type='hidden'])",
+    "select:not([disabled])",
+    "textarea:not([disabled])",
+    "button:not([disabled])",
+    "iframe",
+    "object",
+    "embed",
+    "[contenteditable='true']",
+    "[tabindex]:not([tabindex='-1'])",
+  ].join(", ");
+
+  return [...modal.querySelectorAll(selector)].filter((element) => {
+    return (
+      element.getClientRects().length > 0 &&
+      getComputedStyle(element).visibility !== "hidden" &&
+      !element.closest("[hidden]")
+    );
+  });
+}
+
+document.addEventListener("keydown", function (event) {
+  if (event.key !== "Tab") return;
+
+  const modal = document.querySelector(".modal.show");
+  if (!modal) return;
+
+  const focusableElements = getFocusableElements(modal);
+
+  if (!modal.contains(document.activeElement)) {
+    event.preventDefault();
+
+    if (event.shiftKey) {
+      focusableElements[focusableElements.length - 1]?.focus();
+    } else {
+      focusableElements[0]?.focus();
+    }
+
+    return;
+  }
+
+  if (focusableElements.length === 0) {
+    event.preventDefault();
+    modal.focus();
+    return;
+  }
+
+  const firstElement = focusableElements[0];
+  const lastElement = focusableElements[focusableElements.length - 1];
+
+  if (event.shiftKey && document.activeElement === firstElement) {
+    event.preventDefault();
+    lastElement.focus();
+  } else if (!event.shiftKey && document.activeElement === lastElement) {
+    event.preventDefault();
+    firstElement.focus();
+  }
+});
+
+function openModal(modal, returnFocusTo = document.activeElement) {
+  if (!modal) return;
+
+  if (!document.querySelector(".modal.show")) {
+    lastFocusedElement = returnFocusTo;
+  }
+
+  modal.classList.add("show");
+  resetModalScroll(modal);
+  document.body.classList.add("no-scroll");
+
+  modal.focus();
+}
+
+function closeAllModals({ restoreFocus = true } = {}) {
   const openModals = document.querySelectorAll(".modal.show");
   openModals.forEach((modal) => {
     modal.classList.remove("show");
@@ -262,6 +342,14 @@ function closeAllModals() {
 
   if (openModals.length > 0) {
     document.body.classList.remove("no-scroll");
+
+    if (restoreFocus) {
+      if (lastFocusedElement?.isConnected) {
+        lastFocusedElement.focus();
+      }
+
+      lastFocusedElement = null;
+    }
   }
 }
 
@@ -275,9 +363,13 @@ document.addEventListener("click", function (event) {
   const modalToOpen = document.querySelector(modalSelector);
 
   if (modalToOpen) {
-    modalToOpen.classList.add("show");
-    resetModalScroll(modalToOpen);
-    document.body.classList.add("no-scroll");
+    const activeElement = document.activeElement;
+    const hasOpenModal = document.querySelector(".modal.show");
+
+    const returnFocusTo = hasOpenModal ? lastFocusedElement : activeElement;
+
+    closeAllModals({ restoreFocus: false });
+    openModal(modalToOpen, returnFocusTo);
 
     const serviceId = target.dataset.serviceId;
     if (modalSelector === "#modal2" && serviceId) {
@@ -480,9 +572,6 @@ function renderProjectModal(project) {
   modal.querySelector(".modal-project-img").src = project.image;
   modal.querySelector(".modal-project-features").innerHTML = formattedFeatures;
   modal.querySelector(".modal-project-text").innerHTML = formattedText;
-  modal.classList.add("show");
-  resetModalScroll(modal);
-  document.body.classList.add("no-scroll");
 }
 
 fetch("./assets/data/projects.json")
@@ -610,6 +699,7 @@ function renderAllMembers(members) {
     const clone = teamTemplate.cloneNode(true);
     clone.removeAttribute("id");
     clone.style.display = "";
+    clone.tabIndex = 0;
 
     clone.querySelector(".modal-team-name").textContent = member.name;
     clone.querySelector(".modal-team-position").textContent = member.position;
@@ -680,14 +770,15 @@ planForm.addEventListener("submit", function (e) {
       localStorage.setItem("userName", fullName);
       localStorage.setItem("planName", selectedPlan);
     }
-    closeAllModals();
+    const returnFocusTo = lastFocusedElement;
+
+    closeAllModals({ restoreFocus: false });
 
     setTimeout(() => {
       const modal6 = document.querySelector("#modal6");
+
       if (modal6) {
-        modal6.classList.add("show");
-        resetModalScroll(modal6);
-        document.body.classList.add("no-scroll");
+        openModal(modal6, returnFocusTo);
       }
     }, 50);
   } else {
@@ -706,7 +797,9 @@ paymentForm.addEventListener("submit", function (e) {
   e.preventDefault();
 
   if (paymentForm.checkValidity()) {
-    closeAllModals();
+    const returnFocusTo = lastFocusedElement;
+
+    closeAllModals({ restoreFocus: false });
 
     setTimeout(() => {
       const modal7 = document.querySelector("#modal7");
@@ -718,9 +811,7 @@ paymentForm.addEventListener("submit", function (e) {
           `Welcome aboard, ${userName}!`;
         document.querySelector("#finalPlan").innerHTML =
           `You’ve successfully subscribed to the <strong>${planName}</strong> plan.`;
-        modal7.classList.add("show");
-        resetModalScroll(modal7);
-        document.body.classList.add("no-scroll");
+        openModal(modal7, returnFocusTo);
       }
     }, 50);
   } else {
@@ -830,9 +921,6 @@ function renderModalContent(article) {
     article.excerpt;
   modal.querySelector(".blog-article-text").innerHTML = formattedHTML;
   modal.querySelector(".modal-blog-article-pic").src = article.coverImage;
-  modal.classList.add("show");
-  resetModalScroll(modal);
-  document.body.classList.add("no-scroll");
 }
 
 function renderMainArticle(article) {
@@ -852,10 +940,17 @@ function renderMainArticle(article) {
 
   const modalButton = clone.querySelector("[data-modal-target]");
   if (modalButton) {
-    modalButton.addEventListener("click", (e) => {
-      e.stopPropagation();
+    modalButton.addEventListener("click", (event) => {
+      event.stopPropagation();
+
       const selected = allArticles.find((item) => item.id === article.id);
-      if (selected) renderModalContent(selected);
+
+      if (selected) {
+        renderModalContent(selected);
+
+        const modal = document.querySelector("#modal8");
+        openModal(modal, event.currentTarget);
+      }
     });
   }
 
@@ -878,9 +973,15 @@ function renderListArticles(articles) {
 
     clone.dataset.articleId = article.id;
 
-    clone.addEventListener("click", () => {
+    clone.addEventListener("click", (event) => {
       const selected = allArticles.find((item) => item.id === article.id);
-      if (selected) renderModalContent(selected);
+
+      if (selected) {
+        renderModalContent(selected);
+
+        const modal = document.querySelector("#modal8");
+        openModal(modal, event.currentTarget);
+      }
     });
 
     listContainer.appendChild(clone);
@@ -932,9 +1033,7 @@ form.addEventListener("submit", (event) => {
     const modal = document.querySelector(button.dataset.modalTargetOnSubmit);
 
     if (modal) {
-      modal.classList.add("show");
-      resetModalScroll(modal);
-      document.body.classList.add("no-scroll");
+      openModal(modal);
     }
 
     input.value = "";
@@ -945,27 +1044,7 @@ form.addEventListener("submit", (event) => {
 
 document.querySelectorAll("[data-close]").forEach((btn) => {
   btn.addEventListener("click", () => {
-    const modal = btn.closest(".modal");
-    modal.classList.remove("show");
-    document.body.classList.remove("no-scroll");
-
-    const passwordInput = modal.querySelector(
-      'input[type="text"][name="password"], input[type="password"][name="password"]',
-    );
-    const toggleBtn = modal.querySelector(".modal-form-eye");
-    if (passwordInput && toggleBtn) {
-      passwordInput.type = "password";
-
-      const eyeOpen = toggleBtn.querySelector(".modal-form-eye-open");
-      const eyeClose = toggleBtn.querySelector(".modal-form-eye-close");
-
-      if (eyeOpen && eyeClose) {
-        eyeOpen.classList.remove("hide");
-        eyeClose.classList.add("hide");
-      }
-    }
-
-    document.querySelectorAll(".modal form").forEach((form) => form.reset());
+    closeAllModals();
   });
 });
 

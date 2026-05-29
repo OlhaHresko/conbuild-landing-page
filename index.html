@@ -1210,25 +1210,43 @@
       </p>
     </footer>
 
-    <div class="modal" id="modal1">
+    <div
+      class="modal"
+      id="modal1"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal1-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-services">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
+        <h3 id="modal1-title" class="visually-hidden">Our services</h3>
         <ul class="modal-services-list">
           <li
             class="modal-services-item"
             id="modal-services-template"
             style="display: none"
-            data-modal-target="#modal2"
           >
-            <img src="" alt="" class="modal-services-img" role="presentation" />
-            <div class="modal-services-content">
-              <h4 class="modal-services-title service-name"></h4>
-              <p class="modal-services-descr service-descr"></p>
-            </div>
+            <button
+              type="button"
+              class="modal-services-button"
+              data-modal-target="#modal2"
+            >
+              <img
+                src=""
+                alt=""
+                class="modal-services-img"
+                role="presentation"
+              />
+              <div class="modal-services-content">
+                <h4 class="modal-services-title service-name"></h4>
+                <p class="modal-services-descr service-descr"></p>
+              </div>
+            </button>
           </li>
         </ul>
         <button type="button" class="button modal-subscribe-button" data-close>
@@ -1236,14 +1254,21 @@
         </button>
       </div>
     </div>
-    <div class="modal" id="modal2">
+    <div
+      class="modal"
+      id="modal2"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal2-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-full-service">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
-        <h3 class="full-service-title"></h3>
+        <h3 id="modal2-title" class="full-service-title"></h3>
         <div class="full-service-content-wrapper">
           <div class="full-service-content-container">
             <p
@@ -1264,14 +1289,21 @@
         </div>
       </div>
     </div>
-    <div class="modal" id="modal3">
+    <div
+      class="modal"
+      id="modal3"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal3-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-project">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
-        <h3 class="modal-project-title"></h3>
+        <h3 id="modal3-title" class="modal-project-title"></h3>
         <p class="modal-project-type"></p>
         <div class="modal-project-wrapper">
           <img class="modal-project-img" src="" alt="" />
@@ -1283,14 +1315,23 @@
         </button>
       </div>
     </div>
-    <div class="modal" id="modal4">
+    <div
+      class="modal"
+      id="modal4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal4-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-team">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
-        <h3 class="modal-team-title">Our Team Behind Every Project</h3>
+        <h3 id="modal4-title" class="modal-team-title">
+          Our Team Behind Every Project
+        </h3>
         <ul class="modal-team-list">
           <li
             class="modal-team-item"
@@ -1312,13 +1353,21 @@
         </button>
       </div>
     </div>
-    <div class="modal" id="modal5">
+    <div
+      class="modal"
+      id="modal5"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal5-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-pricing">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
+        <h3 id="modal5-title" class="visually-hidden">Personal Details</h3>
         <div class="modal-progress-bar">
           <div class="modal-progress-bar-first">
             <div class="modal-progress-step done"></div>
@@ -1425,13 +1474,21 @@
         </form>
       </div>
     </div>
-    <div class="modal" id="modal6">
+    <div
+      class="modal"
+      id="modal6"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal6-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-pricing">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
+        <h3 id="modal6-title" class="visually-hidden">Payment Information</h3>
         <div class="modal-progress-bar">
           <div class="modal-progress-bar-first">
             <div class="modal-progress-step done"></div>
@@ -1536,13 +1593,21 @@
         </form>
       </div>
     </div>
-    <div class="modal" id="modal7">
+    <div
+      class="modal"
+      id="modal7"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal7-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-pricing finish">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
+        <h3 id="modal7-title" class="visually-hidden">Welcome</h3>
         <div class="modal-progress-bar celbr">
           <div class="modal-progress-bar-first">
             <div class="modal-progress-step done"></div>
@@ -1575,7 +1640,14 @@
         </button>
       </div>
     </div>
-    <div class="modal" id="modal8">
+    <div
+      class="modal"
+      id="modal8"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal8-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-blog">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
@@ -1587,7 +1659,7 @@
           <span class="blog-author"></span>
           <span class="blog-theme"></span>
         </div>
-        <h3 class="blog-article-title"></h3>
+        <h3 id="modal8-title" class="blog-article-title"></h3>
         <div class="blog-article-content">
           <img
             src=""
@@ -1605,14 +1677,21 @@
         </button>
       </div>
     </div>
-    <div class="modal" id="modal9">
+    <div
+      class="modal"
+      id="modal9"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal9-title"
+      tabindex="-1"
+    >
       <div class="modal-content modal-subscribe">
         <button type="button" class="close-icon" data-close>
           <svg width="18px" height="18px">
             <use href="./assets/sprite.svg#icon-close"></use>
           </svg>
         </button>
-        <h3 class="modal-subscribe-title">You're in!</h3>
+        <h3 id="modal9-title" class="modal-subscribe-title">You're in!</h3>
         <p class="modal-subscribe-text">
           Thanks for subscribing — you'll get our best updates, tips, and
           insights in your inbox every week.

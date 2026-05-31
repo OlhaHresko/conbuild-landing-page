@@ -13,3 +13,18 @@ The project is based on an original Figma design and was developed independently
 The original design was created for a charity HTML event for junior developers. Although I discovered the challenge after the event had ended, I decided to take on the task and develop my own implementation.
 
 The original desktop-only design was extended with a fully responsive layout for mobile, tablet, and desktop screens.
+
+## Features
+
+- **Responsive Layout** - adapted for mobile, tablet, and desktop screen sizes.
+- **Interactive Navigation** - responsive navigation menu, burger menu, social media dropdown, and active section highlighting.
+- **Swiper Carousels** - interactive sliders for services, company information, and projects.
+- **Dynamic Content Rendering** - services, projects, team members, and blog articles loaded from JSON files using the Fetch API.
+- **Interactive Modals** - detailed views for services, projects, team members, and blog articles.
+- **Modal Accessibility** - keyboard navigation, focus trapping, focus restoration, Escape key handling, and background scroll locking.
+- **Animated Statistics** - counters triggered when entering the viewport using the Intersection Observer API.
+- **YouTube Integration** - interactive video selection using the YouTube IFrame Player API.
+- **Interactive Testimonials** - switching between customer reviews and profile information.
+- **Multi-step Pricing Form** - plan selection, form validation, and interactive confirmation screens.
+- **Blog Section** - dynamically rendered articles with a load-more feature and detailed article modals.
+- **Interactive UI Elements** - hover effects, transitions, and micro-interactions.

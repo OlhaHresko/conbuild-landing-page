@@ -28,3 +28,13 @@ The original desktop-only design was extended with a fully responsive layout for
 - **Multi-step Pricing Form** - plan selection, form validation, and interactive confirmation screens.
 - **Blog Section** - dynamically rendered articles with a load-more feature and detailed article modals.
 - **Interactive UI Elements** - hover effects, transitions, and micro-interactions.
+
+## Technologies Used
+
+- **HTML5** - semantic markup and page structure.
+- **CSS3** - responsive layouts, Flexbox, media queries, CSS custom properties, and fluid typography.
+- **JavaScript (ES6+)** - DOM manipulation, event handling, dynamic content rendering, and interactive functionality.
+- **Swiper.js 11** - touch-enabled carousels and sliders.
+- **YouTube IFrame Player API** - embedded video playback and controls.
+- **JSON** - structured content storage.
+- **Google Fonts** - Barlow, Jost, and DM Sans.

@@ -38,3 +38,32 @@ The original desktop-only design was extended with a fully responsive layout for
 - **YouTube IFrame Player API** - embedded video playback and controls.
 - **JSON** - structured content storage.
 - **Google Fonts** - Barlow, Jost, and DM Sans.
+
+## Technical Highlights
+
+### Responsive Design
+
+The original Figma design was desktop-only. The responsive layout was developed independently, using CSS media queries and flexible sizing techniques to accommodate different screen sizes.
+
+### Dynamic Content Rendering
+
+Content for services, projects, team members, and blog articles is stored in separate JSON files and loaded dynamically using the Fetch API.
+
+### Modal Management
+
+Custom modal functionality includes:
+
+- Focus trapping and keyboard navigation.
+- Focus restoration after closing a modal.
+- Closing modals with the Escape key.
+- Closing modals by clicking the backdrop.
+- Background scroll locking.
+- Form and UI state resetting when modals are closed.
+
+### Reusable SVG Icons
+
+SVG sprite implementation allows icons to be reused throughout the interface without duplicating SVG markup.
+
+### Fluid Typography
+
+CSS clamp() is used to create fluid font sizes that adapt smoothly to different viewport widths.

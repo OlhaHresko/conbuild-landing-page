@@ -70,6 +70,7 @@ CSS clamp() is used to create fluid font sizes that adapt smoothly to different 
 
 ## Project Structure
 
+```text
 conbuild-landing-page/
 ├── assets/
 │ ├── data/
@@ -93,6 +94,7 @@ conbuild-landing-page/
 ├── index.html
 ├── prettierrc.json
 └── README.md
+```
 
 ## Getting Started
 
@@ -113,3 +115,19 @@ No build tools or package installation are required.
 ## Limitations
 
 This project focuses on frontend development. Forms demonstrate client-side interactions and validation only. No backend integration, actual data submission, or payment processing is implemented.
+
+## Credits & Acknowledgements
+
+The project is based on a Figma design shared by [Natalia Davydova](t.me/natti_jun_front) as part of a charity HTML event for junior developers.
+
+The original challenge was to build a website using HTML, CSS, and JavaScript without frameworks.
+
+I discovered the challenge after the event had ended and completed it independently as a personal portfolio project.
+
+- [Original Figma design](https://www.figma.com/design/xQeRhxFMgHJ1aqcvFNNoyV/Conbuild_With_Out_Products?node-id=0-1&p=f)
+
+- [Original challenge post](https://t.me/natti_jun_front/241)
+
+## Author
+
+**Olha Hresko**

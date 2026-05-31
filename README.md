@@ -67,3 +67,29 @@ SVG sprite implementation allows icons to be reused throughout the interface wit
 ### Fluid Typography
 
 CSS clamp() is used to create fluid font sizes that adapt smoothly to different viewport widths.
+
+## Project Structure
+
+conbuild-landing-page/
+├── assets/
+│ ├── data/
+│ │ ├── blog-posts.json
+│ │ ├── projects.json
+│ │ ├── services.json
+│ │ └── team.json
+│ ├── img/
+│ │ ├── about/
+│ │ ├── blog/
+│ │ ├── projects/
+│ │ ├── team/
+│ │ └── testimonials/
+│ └── sprite.svg
+├── css/
+│ └── styles.css
+├── js/
+│ └── main.js
+├── favicon.ico
+├── favicon.svg
+├── index.html
+├── prettierrc.json
+└── README.md

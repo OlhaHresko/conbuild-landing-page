@@ -93,3 +93,23 @@ conbuild-landing-page/
 ├── index.html
 ├── prettierrc.json
 └── README.md
+
+## Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+
+git clone https://github.com/OlhaHresko/conbuild-landing-page.git
+
+2. Open the project folder in your code editor.
+
+3. Start a local development server (for example, using the Live Server extension in Visual Studio Code).
+
+4. Open the local URL provided by the development server in your browser.
+
+No build tools or package installation are required.
+
+## Limitations
+
+This project focuses on frontend development. Forms demonstrate client-side interactions and validation only. No backend integration, actual data submission, or payment processing is implemented.

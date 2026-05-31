@@ -118,7 +118,7 @@ This project focuses on frontend development. Forms demonstrate client-side inte
 
 ## Credits & Acknowledgements
 
-The project is based on a Figma design shared by [Natalia Davydova](t.me/natti_jun_front) as part of a charity HTML event for junior developers.
+The project is based on a Figma design shared by [Natalia Davydova](https://t.me/natti_jun_front) as part of a charity HTML event for junior developers.
 
 The original challenge was to build a website using HTML, CSS, and JavaScript without frameworks.
 
